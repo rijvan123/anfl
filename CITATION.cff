@@ -1,0 +1,36 @@
+# ANFL software citation. Author: Rijvan Beg, Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India (rijvan.beg@gmail.com).
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "An Adaptive Neuro-Forensic Learning Framework for Cross-Variant Malware Detection, Behavioural Evidence Correlation, and Intelligent Localization of Obfuscated Cyber Threats"
+abstract: "Code, configuration, evidence-graph schema, split and variant-cluster index, results and figure scripts for ANFL, an adaptive neuro-forensic learning framework, accompanying the manuscript submitted to the International Journal of Machine Learning and Cybernetics (Springer)."
+authors:
+  - family-names: Beg
+    given-names: Rijvan
+    affiliation: "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"
+    email: rijvan.beg@gmail.com
+version: 1.0.0
+date-released: "2026-12-16"
+doi: 10.5281/zenodo.25388374
+license: MIT
+repository-code: "https://github.com/rijvan123/anfl"
+keywords:
+  - Adaptive learning
+  - Malware variants
+  - Evidence correlation
+  - Graph neural networks
+  - Digital forensics
+preferred-citation:
+  type: article
+  title: "An Adaptive Neuro-Forensic Learning Framework for Cross-Variant Malware Detection, Behavioural Evidence Correlation, and Intelligent Localization of Obfuscated Cyber Threats"
+  authors:
+    - family-names: Beg
+      given-names: Rijvan
+      affiliation: "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"
+      email: rijvan.beg@gmail.com
+  journal: "International Journal of Machine Learning and Cybernetics"
+  publisher:
+    name: Springer
+  issn: 1868-8071
+  year: 2026
+  notes: "Manuscript submitted."

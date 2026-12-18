@@ -1,0 +1,433 @@
+{
+ "D1_EMBER2024": {
+  "records_subsampled": 324702,
+  "after_sha256_dedup": 324702,
+  "dups_removed": 0,
+  "by_split": {
+   "train": 240655,
+   "test": 60068,
+   "val": 19940,
+   "challenge": 4039
+  },
+  "by_split_label": {
+   "challenge|1.0": 4039,
+   "test|0.0": 30077,
+   "test|1.0": 29991,
+   "train|0.0": 120614,
+   "train|1.0": 120041,
+   "val|0.0": 9911,
+   "val|1.0": 10029
+  },
+  "file_type": {
+   "Win32": 243683,
+   "Win64": 81019
+  },
+  "families_nonempty_share_malicious": 0.8552468007312615,
+  "n_families": 3158,
+  "weeks": 64,
+  "full_lines": 5126315,
+  "full_unique_sha256": 2566315,
+  "full_duplicate_lines": 2560000,
+  "capa": {
+   "share_with_caps": 0.7982919723315532,
+   "share_with_caps_malicious": 0.8772516758074345,
+   "share_with_caps_benign": 0.7176124830325898,
+   "mean_caps_when_present": 17.364060384171722,
+   "share_with_active_ttps": 0.7290192237805742,
+   "unmapped_inactive_ttp_ids": [],
+   "remapped_by_full_crosswalk": {
+    "T1562.004": 484,
+    "T1562.009": 66
+   }
+  },
+  "obfuscation": {
+   "packer_tag_share": 0.03745896237165155,
+   "entropy_rule_share": 0.3422184033359819,
+   "kappa_tag_vs_entropy": 0.10899009067958887,
+   "agreement_tag_vs_entropy": 0.6845476775628114,
+   "packer_tag_top": {
+    "upx": 3840,
+    "vmprotect": 3523,
+    "themida": 2497,
+    "nsis": 1336,
+    "enigmaprotector": 289,
+    "petite": 163,
+    "obsidium": 83,
+    "nspm": 74,
+    "mpress": 66,
+    "nspack": 47,
+    "mystic": 41,
+    "aspack": 39,
+    "nsanti": 34,
+    "pecompact": 32,
+    "armadillo": 27
+   },
+   "file_property_top": {
+    "vb": 2498,
+    "python": 1187,
+    "msil": 845,
+    "codecpack": 574,
+    "autoit": 375,
+    "bat": 169,
+    "js": 155,
+    "hllo": 135,
+    "shellcode": 84,
+    "powershell": 31,
+    "java": 24,
+    "vbs": 17,
+    "script": 13,
+    "sfx": 8,
+    "driver": 5
+   }
+  },
+  "variant_clusters_sensitivity": [
+   {
+    "families": 3130,
+    "eligible_families": 186,
+    "clusters_total": 31607,
+    "clusters_eligible": 2023,
+    "samples_eligible": 88158,
+    "test_clusters": 435,
+    "leak_clusters_across_splits": 0,
+    "definition": "import_J0.9",
+    "seconds": 60.3
+   },
+   {
+    "families": 3130,
+    "eligible_families": 184,
+    "clusters_total": 28623,
+    "clusters_eligible": 1882,
+    "samples_eligible": 90166,
+    "test_clusters": 408,
+    "leak_clusters_across_splits": 0,
+    "definition": "import_J0.8",
+    "seconds": 59.7
+   },
+   {
+    "families": 3130,
+    "eligible_families": 192,
+    "clusters_total": 36716,
+    "clusters_eligible": 2266,
+    "samples_eligible": 85652,
+    "test_clusters": 482,
+    "leak_clusters_across_splits": 0,
+    "definition": "import_J1.0",
+    "seconds": 3.2
+   },
+   {
+    "families": 3130,
+    "eligible_families": 197,
+    "clusters_total": 41696,
+    "clusters_eligible": 2732,
+    "samples_eligible": 81048,
+    "test_clusters": 569,
+    "leak_clusters_across_splits": 0,
+    "definition": "section_layout",
+    "seconds": 3.8
+   }
+  ],
+  "leakage_temporal_sha256": 0
+ },
+ "D3_QuoVadis": {
+  "static_rows": 92042,
+  "static_unique_sha256": 91596,
+  "speakeasy_reports": 92700,
+  "speakeasy_unique_sha256": 92253,
+  "joined": 92253,
+  "both_views": 91596,
+  "static_only": 0,
+  "speakeasy_only": 657,
+  "split_mismatch": 446,
+  "class_mismatch": 0,
+  "by_split_class": {
+   "test|backdoor": 1940,
+   "test|benign": 8003,
+   "test|coinminer": 1684,
+   "test|dropper": 252,
+   "test|keylogger": 595,
+   "test|ransomware": 2139,
+   "test|rat": 1258,
+   "test|trojan": 1085,
+   "train|backdoor": 11061,
+   "train|benign": 24667,
+   "train|coinminer": 6891,
+   "train|dropper": 8243,
+   "train|keylogger": 4378,
+   "train|ransomware": 9627,
+   "train|rat": 1697,
+   "train|trojan": 8733
+  },
+  "speakeasy_empty_trace_share": 0.14593563352953293,
+  "speakeasy_error_share": 0.6240881055358634,
+  "malware_prevalence_test": 0.5280136824722812,
+  "leakage_sha256": 0
+ },
+ "D2_WinMET": {
+  "reports": 31844,
+  "after_sha256_dedup": 31844,
+  "volumes": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "labels": {
+   "with_avclass": 29998,
+   "families": 1051,
+   "top_families": {
+    "Redline": 4438,
+    "Vbclone": 4023,
+    "Berbew": 2794,
+    "Agenttesla": 1201,
+    "Cosmu": 899,
+    "Taskun": 856,
+    "Disabler": 799,
+    "Amadey": 763,
+    "Gamarue": 546,
+    "Noon": 530,
+    "Strab": 468,
+    "Snojan": 433,
+    "Stop": 399,
+    "Snakelogger": 365,
+    "Virlock": 326,
+    "Qbot": 315,
+    "Equationdrug": 270,
+    "Mokes": 262,
+    "Blihan": 261,
+    "Dofoil": 254
+   },
+   "avclass_vs_cape_agree_share": 0.30452030135342356,
+   "consensus_entries": 31844
+  },
+  "dates": {
+   "collect_date_share": 0.2883431729682201,
+   "collect_range": [
+    "2010-05-18 00:00:00",
+    "2024-11-29 00:00:00"
+   ],
+   "analysis_range": [
+    "2023-10-06 16:59:02",
+    "2025-06-04 11:20:57"
+   ],
+   "invalid_collect_dates_dropped": 6603
+  },
+  "obfuscation": {
+   "share_sig": 0.01815936175184431,
+   "share_peid": 0.0,
+   "share_entropy": 0.6268317922355376,
+   "kappa_sig_entropy": 0.0047214043428359664,
+   "kappa_sig_peid": NaN,
+   "kappa_peid_entropy": NaN,
+   "majority2of3_share": 0.012851754180992755
+  },
+  "signatures": {
+   "total": 302485,
+   "known_in_cape_community": 0.9123361488999454,
+   "with_active_v20.1_ttp": 0.552443922839149,
+   "distinct": 269,
+   "top": [
+    [
+     "cape_detected_threat",
+     24572
+    ],
+    [
+     "network_multiple_direct_ip_connections",
+     22014
+    ],
+    [
+     "antidebug_setunhandledexceptionfilter",
+     16881
+    ],
+    [
+     "injection_rwx",
+     15435
+    ],
+    [
+     "procmem_yara",
+     15094
+    ],
+    [
+     "stealth_network",
+     14684
+    ],
+    [
+     "reads_self",
+     14470
+    ],
+    [
+     "persistence_autorun",
+     13080
+    ],
+    [
+     "stealth_timeout",
+     11539
+    ],
+    [
+     "antidebug_guardpages",
+     11117
+    ],
+    [
+     "cape_extracted_content",
+     10286
+    ],
+    [
+     "deletes_executed_files",
+     9167
+    ],
+    [
+     "ransomware_file_modifications",
+     7586
+    ],
+    [
+     "terminates_remote_process",
+     6571
+    ],
+    [
+     "dead_connect",
+     5423
+    ]
+   ]
+  },
+  "graphs": {
+   "n": 31844,
+   "mean_nodes": 206.43490139429719,
+   "max_nodes": 512,
+   "share_with_Gb_marks": 0.8473495791985931,
+   "mean_Gb_marks": 23.336515513126493,
+   "Gb_marks_lost_to_pruning": 106498,
+   "node_type_totals": {
+    "process": 1968556,
+    "api_window": 1830154,
+    "file_registry_event": 2212094,
+    "network_event": 111985,
+    "signature": 302485,
+    "attack_technique": 148439
+   }
+  },
+  "variant_clusters_sensitivity": [
+   {
+    "families": 941,
+    "eligible_families": 27,
+    "clusters_total": 3823,
+    "clusters_eligible": 256,
+    "samples_eligible": 12771,
+    "test_clusters": 57,
+    "leak_clusters_across_splits": 0,
+    "definition": "imphash_J0.9"
+   },
+   {
+    "families": 941,
+    "eligible_families": 31,
+    "clusters_total": 3392,
+    "clusters_eligible": 212,
+    "samples_eligible": 13212,
+    "test_clusters": 48,
+    "leak_clusters_across_splits": 0,
+    "definition": "imphash_J0.8"
+   },
+   {
+    "families": 941,
+    "eligible_families": 29,
+    "clusters_total": 4599,
+    "clusters_eligible": 293,
+    "samples_eligible": 13001,
+    "test_clusters": 64,
+    "leak_clusters_across_splits": 0,
+    "definition": "imphash_J1.0"
+   },
+   {
+    "families": 941,
+    "eligible_families": 47,
+    "clusters_total": 5478,
+    "clusters_eligible": 487,
+    "samples_eligible": 16184,
+    "test_clusters": 101,
+    "leak_clusters_across_splits": 0,
+    "definition": "section_layout"
+   }
+  ],
+  "Ga_overlap_with_EMBER2024_full": 668,
+  "Ga_overlap_in_EMBER_subsample": 78,
+  "Ga": {
+   "overlap_samples_with_report": 668,
+   "with_capa": 613,
+   "with_>=1_link": 28,
+   "links_total": 37,
+   "mean_links_when_present": 1.3214285714285714
+  },
+  "leakage_temporal_sha256": 0
+ },
+ "cross_source": {
+  "api_vocab": {
+   "cape_top": 308,
+   "speakeasy_top": 468,
+   "shared": 84,
+   "jaccard": 0.12138728323699421
+  },
+  "note": "samples: first 3,000 WinMET reports and 20,000 Speakeasy reports",
+  "family_overlap_D1_D2": [
+   "1clickdownload",
+   "4shared",
+   "7ev3n",
+   "7zip",
+   "admoke",
+   "adposhel",
+   "adrotator",
+   "advertload",
+   "aenjaris",
+   "agenttesla",
+   "agobot",
+   "alawar",
+   "alien",
+   "allaple",
+   "alyak",
+   "amadey",
+   "ammyy",
+   "amonetize",
+   "amsietwpatch",
+   "antavmu",
+   "appster",
+   "ardamax",
+   "asparnet",
+   "asyncrat",
+   "atbot",
+   "autinject",
+   "avaddon",
+   "avemaria",
+   "axespec",
+   "azero",
+   "azorult",
+   "babar",
+   "babylon",
+   "badda",
+   "baidence",
+   "baidu",
+   "baidusearch",
+   "banbra",
+   "bancos",
+   "bancteian",
+   "bandra",
+   "banload",
+   "baofeng",
+   "batch",
+   "batcloak",
+   "bayrob",
+   "beastdoor",
+   "beaugrit",
+   "beebone",
+   "berbew",
+   "bestafera",
+   "betload",
+   "bettersurf",
+   "bifrose",
+   "bingoml",
+   "birele",
+   "bitmin",
+   "bitser",
+   "blackhole",
+   "blackmoon"
+  ],
+  "n_family_overlap_D1_D2": 529
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "An Adaptive Neuro-Forensic Learning Framework for Cross-Variant Malware Detection, Behavioural Evidence Correlation, and Intelligent Localization of Obfuscated Cyber Threats",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-16",
+  "creators": [
+    {
+      "name": "Beg, Rijvan",
+      "affiliation": "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"
+    }
+  ],
+  "description": "<p>Code, configuration, evidence-graph schema, split and variant-cluster index, results and figure scripts for ANFL, an adaptive neuro-forensic learning framework that detects malware across its variants, correlates behavioural evidence from static, dynamic and memory views into evidence chains, and localizes the evidence of obfuscated threats. Accompanies the manuscript submitted to the International Journal of Machine Learning and Cybernetics (Springer). Author: Rijvan Beg, Department of Computer Science and Engineering, SRM University-AP. No raw datasets or binaries are redistributed.</p>",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": ["Adaptive learning", "Malware variants", "Evidence correlation", "Graph neural networks", "Digital forensics", "MITRE ATT&CK"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/rijvan123/anfl/tree/v1.0.0", "relation": "isSupplementTo", "resource_type": "software", "scheme": "url"}
+  ],
+  "notes": "Journal: International Journal of Machine Learning and Cybernetics (Springer), ISSN 1868-8071 (print), 1868-808X (electronic). Archive DOI of this release (v1.0.0): 10.5281/zenodo.25388374, https://doi.org/10.5281/zenodo.25388374."
+}

@@ -1,0 +1,5 @@
+families,eligible_families,clusters_total,clusters_eligible,samples_eligible,test_clusters,leak_clusters_across_splits,definition,seconds
+3130,186,31607,2023,88158,435,0,import_J0.9,60.3
+3130,184,28623,1882,90166,408,0,import_J0.8,59.7
+3130,192,36716,2266,85652,482,0,import_J1.0,3.2
+3130,197,41696,2732,81048,569,0,section_layout,3.8

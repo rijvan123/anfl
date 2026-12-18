@@ -1,0 +1,160 @@
+{
+ "label": "measured",
+ "sample_sha256": "11f92e94779bb92b48a6ce6b0f12e262b931ff2d8f1eeb6000d708b5f3059abb",
+ "family_avclass": "Amadey",
+ "cape_family": "Amadey",
+ "packer_evidence": {
+  "obf_sig": 1,
+  "obf_entropy": 0,
+  "max_section_entropy": 6.57,
+  "peid": ""
+ },
+ "cluster": "Amadey::856da7bd75c5064a2e1349f004b2f86f",
+ "n_variants_in_cluster": 95,
+ "variant_predictions": {
+  "Amadey": 94,
+  "Stop": 1
+ },
+ "variant_splits": {
+  "train": 82,
+  "test": 5,
+  "val": 8
+ },
+ "predicted_family": "Amadey",
+ "p_pred": 0.3118025064468384,
+ "n_windows": 185,
+ "n_marked_windows": 3,
+ "rho_windows": {
+  "mean": 0.3665101230144501,
+  "min": 0.3342931568622589,
+  "max": 0.38802310824394226
+ },
+ "view_reliability_indicators_mean": [
+  0.001604729681275785,
+  0.8228884935379028,
+  0.227027028799057,
+  0.693359375,
+  0.0
+ ],
+ "top_chains": [
+  {
+   "score": 0.9963789582252502,
+   "window": 5,
+   "window_top_category": "process",
+   "signature": "stealth_window",
+   "technique": "T1564.003",
+   "corroborated_by_G-b": false
+  },
+  {
+   "score": 0.9949676394462585,
+   "window": 238,
+   "window_top_category": "system",
+   "signature": "stealth_window",
+   "technique": "T1564.003",
+   "corroborated_by_G-b": false
+  },
+  {
+   "score": 0.9923852682113647,
+   "window": 268,
+   "window_top_category": "system",
+   "signature": "stealth_window",
+   "technique": "T1564.003",
+   "corroborated_by_G-b": false
+  }
+ ],
+ "top5_regions": [
+  {
+   "window": 108,
+   "relevance_norm": 1.0,
+   "rho": 0.3694530725479126,
+   "marked": false,
+   "categories": {
+    "registry": 0.69,
+    "process": 0.19,
+    "misc": 0.08
+   }
+  },
+  {
+   "window": 124,
+   "relevance_norm": 0.9083551168441772,
+   "rho": 0.3694530725479126,
+   "marked": false,
+   "categories": {
+    "registry": 0.69,
+    "misc": 0.14,
+    "process": 0.13
+   }
+  },
+  {
+   "window": 116,
+   "relevance_norm": 0.899933397769928,
+   "rho": 0.3694530725479126,
+   "marked": false,
+   "categories": {
+    "registry": 0.72,
+    "process": 0.13,
+    "misc": 0.11
+   }
+  },
+  {
+   "window": 134,
+   "relevance_norm": 0.8698341250419617,
+   "rho": 0.3694530725479126,
+   "marked": false,
+   "categories": {
+    "registry": 0.72,
+    "process": 0.13,
+    "misc": 0.11
+   }
+  },
+  {
+   "window": 154,
+   "relevance_norm": 0.8528662919998169,
+   "rho": 0.3694530725479126,
+   "marked": false,
+   "categories": {
+    "registry": 0.8,
+    "process": 0.16,
+    "misc": 0.03
+   }
+  }
+ ],
+ "conformal_alpha0.1_any_region": {
+  "q_hat": 0.06444563716650009,
+  "set_size": 39,
+  "covers_a_marked_window": true
+ },
+ "adaptation": {
+  "windows_of_500": 10,
+  "alarms": 4,
+  "updates": 2,
+  "rollbacks": 2,
+  "family_before": "Bladabindi",
+  "family_after": "Bladabindi",
+  "events": [
+   {
+    "window": 5,
+    "mmd2": 0.009978115558624268,
+    "rolled_back": false
+   },
+   {
+    "window": 6,
+    "mmd2": 0.012424647808074951,
+    "rolled_back": true
+   },
+   {
+    "window": 7,
+    "mmd2": 0.02022421360015869,
+    "rolled_back": false
+   },
+   {
+    "window": 8,
+    "mmd2": 0.009646058082580566,
+    "rolled_back": true
+   }
+  ]
+ },
+ "ledger_entry_head": "7216b5574411a5c4874a9c530ef521f4e55ed6e6117badf8e98857b1a13459b9",
+ "ledger_verify": -1
+}
+curves done 60

@@ -1,0 +1,33 @@
+# ANFL: An Adaptive Neuro-Forensic Learning Framework for Cross-Variant Malware Detection, Behavioural Evidence
+# Correlation, and Intelligent Localization of Obfuscated Cyber Threats. International Journal of Machine Learning
+# and Cybernetics. Rijvan Beg, Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240,
+# Andhra Pradesh, India (rijvan.beg@gmail.com). Archive: https://doi.org/10.5281/zenodo.25388374
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anfl"
+version = "1.0.0"
+description = "An Adaptive Neuro-Forensic Learning Framework for Cross-Variant Malware Detection, Behavioural Evidence Correlation, and Intelligent Localization of Obfuscated Cyber Threats (International Journal of Machine Learning and Cybernetics)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Rijvan Beg", email = "rijvan.beg@gmail.com"}]
+requires-python = ">=3.11"
+keywords = ["malware", "adaptive learning", "evidence correlation", "graph neural networks", "digital forensics"]
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3", "Topic :: Security"]
+dependencies = ["numpy", "pandas", "scikit-learn", "scipy", "torch", "pyarrow"]
+
+[project.optional-dependencies]
+full = ["lightgbm", "xgboost", "shap", "captum", "networkx", "matplotlib", "datasketch", "huggingface_hub", "py7zr", "ijson", "orjson", "polars", "tqdm"]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/rijvan123/anfl"
+Archive = "https://doi.org/10.5281/zenodo.25388374"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

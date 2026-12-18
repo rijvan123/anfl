@@ -1,0 +1,7 @@
+old_id,v20.1_id,v20.1_name,old_id_active_in_v20.1
+T1070.001,T1685.005,Clear Windows Event Logs,False
+T1562,T1685,Disable or Modify Tools,False
+T1562.001,T1685,Disable or Modify Tools,False
+T1562.006,T1685,Disable or Modify Tools,False
+T1562.002,T1685.001,Disable or Modify Windows Event Log,False
+T1562.003,T1690,Prevent Command History Logging,False

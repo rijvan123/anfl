@@ -1,0 +1,12926 @@
+{
+"Evade_Execute_Via_DeviceCredentialDeployment": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"Evade_Execution_Via_ASPNet_Compiler": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218.004"
+]
+},
+"Evade_Execution_Via_Filter_Manager_Control": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1562.001"
+]
+},
+"Evade_Execution_Via_Intel_GFXDownloadWrapper": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"Execute_Binary_Via_OpenSSH": {
+"categories": [
+"bypass",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"Execute_Binary_Via_PesterPSModule": {
+"categories": [
+"bypass",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"Execute_Binary_Via_ScriptRunner": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"Execute_Binary_Via_VisualStudioLiveShare": {
+"categories": [
+"bypass",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"Execute_Msiexec_Via_Explorer": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"Indirect_Command_Execution_Via_ConsoleWindowHost": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"Perform_Malicious_Activities_Via_Headless_Browser": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1105"
+]
+},
+"Potential_Lateral_Movement_Via_SMBEXEC": {
+"categories": [
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"Register_DLL_Via_CertOC": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"Register_DLL_Via_MSIEXEC": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"Register_DLL_Via_Odbcconf": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"Scriptlet_Proxy_Execution_Via_Pubprn": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"Suspicious_Execution_Via_MicrosoftExchangeTransportAgent": {
+"categories": [
+"evasion",
+"execution",
+"persistence"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1505.002"
+]
+},
+"Suspicious_Scheduled_Task_Creation_Via_Masqueraded_XML_File": {
+"categories": [
+"evasion",
+"execution",
+"persistence"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1053.005"
+]
+},
+"access_auto_logons_via_registry": {
+"categories": [
+"credentials"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1552",
+"T1552.001"
+]
+},
+"access_boot_key_via_registry": {
+"categories": [
+"credentials"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1003.002",
+"T1003.004"
+]
+},
+"access_windows_passwords_vault": {
+"categories": [
+"credential_access"
+],
+"file": "modules/signatures/windows/credential_access.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"accesses_ai_agent_config": {
+"categories": [
+"infostealer",
+"credential_access"
+],
+"file": "modules/signatures/windows/accesses_ai_agent_config.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1005"
+]
+},
+"accesses_local_llm_assets": {
+"categories": [
+"discovery",
+"infostealer"
+],
+"file": "modules/signatures/windows/accesses_local_llm_assets.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1005"
+]
+},
+"accesses_mailslot": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/accesses_netlogon.py",
+"mbcs": [
+"OB0007",
+"E1082"
+],
+"severity": 2,
+"ttps": [
+"T1082"
+]
+},
+"accesses_netlogon_regkey": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/accesses_netlogon.py",
+"mbcs": [
+"OB0007",
+"E1082"
+],
+"severity": 2,
+"ttps": [
+"T1012",
+"T1082"
+]
+},
+"accesses_office_username": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/office_suspicious.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"accesses_public_folder": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/accesses_public_folder.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1548",
+"T1078",
+"T1036"
+]
+},
+"accesses_recyclebin": {
+"categories": [
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/recyclebin_access.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1074"
+]
+},
+"accesses_sysvol": {
+"categories": [
+"credential_access"
+],
+"file": "modules/signatures/windows/accesses_sysvol.py",
+"mbcs": [
+"OB0005"
+],
+"severity": 3,
+"ttps": [
+"T1081"
+]
+},
+"add_windows_defender_exclusions": {
+"categories": [
+"bypass",
+"stealth",
+"anti-av"
+],
+"file": "modules/signatures/windows/disables_windefender.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1562.001"
+]
+},
+"adds_admin_user": {
+"categories": [
+"account"
+],
+"file": "modules/signatures/windows/account_modifications.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1136"
+]
+},
+"adds_user": {
+"categories": [
+"account"
+],
+"file": "modules/signatures/windows/account_modifications.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1136"
+]
+},
+"adfind_domain_enumeration": {
+"categories": [
+"command",
+"lateral"
+],
+"file": "modules/signatures/windows/domain_enumeration.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1482"
+]
+},
+"allaple_mutexes": {
+"categories": [
+"malware"
+],
+"file": "modules/signatures/deprecated/worm_allaple_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"allocated_memory_protection_noaccess": {
+"categories": [
+"evasion",
+"stealth",
+"defense_evasion",
+"obfuscation"
+],
+"file": "modules/signatures/windows/exception_execution.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1027",
+"T1055"
+]
+},
+"alphacrypt_behavior": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/alphacrypt_apis.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"alters_windows_utility": {
+"categories": [
+"command",
+"stealth",
+"evasion"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1036"
+]
+},
+"amsi_bypass_via_com_registry": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1562"
+]
+},
+"amsi_enumeration": {
+"categories": [
+"discovery",
+"defense_evasion"
+],
+"file": "modules/signatures/windows/bypass_amsi.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1518",
+"T1562"
+]
+},
+"andromeda_behavior": {
+"categories": [
+"trojan"
+],
+"file": "modules/signatures/deprecated/andromeda_apis.py",
+"mbcs": [
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1082"
+]
+},
+"andromut_mutexes": {
+"categories": [
+"trojan"
+],
+"file": "modules/signatures/deprecated/downloader_andromut_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"angler_js": {
+"categories": [
+"exploit_kit"
+],
+"file": "modules/signatures/deprecated/ek_angler.py",
+"mbcs": [
+"OB0008",
+"E1059",
+"OB0009",
+"E1190"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"anomalous_deletefile": {
+"categories": [
+"malware"
+],
+"file": "modules/signatures/windows/anomalous_deletefile.py",
+"mbcs": [
+"OB0008",
+"E1485"
+],
+"severity": 2,
+"ttps": [
+"T1485"
+]
+},
+"antianalysis_detectfile": {
+"categories": [
+"anti-analysis",
+"discovery"
+],
+"file": "modules/signatures/windows/antianalysis_detectfile.py",
+"mbcs": [
+"OB0007",
+"B0013",
+"B0013.008",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antianalysis_detectreg": {
+"categories": [
+"anti-analysis",
+"discovery"
+],
+"file": "modules/signatures/windows/antianalysis_detectreg.py",
+"mbcs": [
+"OB0007",
+"B0013"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antianalysis_tls_section": {
+"categories": [
+"anti-analysis"
+],
+"file": "modules/signatures/all/antianalysis_tls.py",
+"mbcs": [
+"B0002",
+"B0003",
+"E1055"
+],
+"severity": 2,
+"ttps": [
+"T1055"
+]
+},
+"antiav_360_libs": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/antiav_360_libs.py",
+"mbcs": [
+"OB0001",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antiav_ahnlab_libs": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/antiav_ahnlab_libs.py",
+"mbcs": [
+"OB0001",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antiav_apioverride_libs": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_apioverride_libs.py",
+"mbcs": [
+"OB0001",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antiav_avast_libs": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/antiav_avast_libs.py",
+"mbcs": [
+"OB0001",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antiav_bitdefender_libs": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/antiav_bitdefender_libs.py",
+"mbcs": [
+"OB0001",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antiav_bullguard_libs": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/antiav_bullguard_libs.py",
+"mbcs": [
+"OB0001",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antiav_detectfile": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/antiav_detectfile.py",
+"mbcs": [
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antiav_detectreg": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/antiav_detectreg.py",
+"mbcs": [
+"OB0006",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antiav_emsisoft_libs": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/antiav_emsisoft_libs.py",
+"mbcs": [
+"OB0001",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antiav_nthookengine_libs": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_nthookengine_libs.py",
+"mbcs": [
+"OB0001",
+"B0001",
+"B0001.001",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antiav_qurb_libs": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/antiav_qurb_libs.py",
+"mbcs": [
+"OB0001",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antiav_servicestop": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/antiav_servicestop.py",
+"mbcs": [
+"OB0006",
+"F0004",
+"F0011"
+],
+"severity": 3,
+"ttps": [
+"T1031",
+"T1089"
+]
+},
+"antiav_srp": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/antiav_srp.py",
+"mbcs": [
+"OB0006",
+"B0047",
+"F0004",
+"F0004.005"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"antiav_whitespace": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/antiav_whitespace.py",
+"mbcs": [
+"OB0006",
+"F0004"
+],
+"severity": 2,
+"ttps": [
+"T1027"
+]
+},
+"antidebug_addvectoredexceptionhandler": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_addvectoredexceptionhandler.py",
+"mbcs": [
+"OB0001",
+"B0001"
+],
+"severity": 1,
+"ttps": [
+"T1106"
+]
+},
+"antidebug_checkremotedebuggerpresent": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_checkremotedebuggerpresent.py",
+"mbcs": [
+"OB0001",
+"B0001"
+],
+"severity": 3,
+"ttps": [
+"T1106"
+]
+},
+"antidebug_debugactiveprocess": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_debugactiveprocess.py",
+"mbcs": [
+"OB0001",
+"B0001"
+],
+"severity": 2,
+"ttps": [
+"T1106"
+]
+},
+"antidebug_devices": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_devices.py",
+"mbcs": [
+"OB0001",
+"OB0007",
+"B0013"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1083"
+]
+},
+"antidebug_gettickcount": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_gettickcount.py",
+"mbcs": [
+"OB0001",
+"B0001",
+"B0001.032"
+],
+"severity": 1,
+"ttps": [
+"T1497"
+]
+},
+"antidebug_guardpages": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_guardpages.py",
+"mbcs": [
+"OB0001",
+"B0001",
+"B0001.009",
+"B0002",
+"B0002.008"
+],
+"severity": 2,
+"ttps": [
+"T1106"
+]
+},
+"antidebug_ntcreatethreadex": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_ntcreatethreadex.py",
+"mbcs": [
+"OB0001",
+"B0002"
+],
+"severity": 2,
+"ttps": [
+"T1106"
+]
+},
+"antidebug_ntsetinformationthread": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_ntsetinformationthread.py",
+"mbcs": [
+"OB0001",
+"B0001",
+"B0001.014"
+],
+"severity": 2,
+"ttps": [
+"T1106"
+]
+},
+"antidebug_outputdebugstring": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_outputdebugstring.py",
+"mbcs": [
+"OB0001",
+"B0001",
+"B0001.016"
+],
+"severity": 1,
+"ttps": [
+"T1106"
+]
+},
+"antidebug_setunhandledexceptionfilter": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_setunhandledexceptionfilter.py",
+"mbcs": [
+"OB0001",
+"B0001",
+"B0001.030"
+],
+"severity": 1,
+"ttps": [
+"T1106"
+]
+},
+"antidebug_windows": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/antidebug_windows.py",
+"mbcs": [
+"OB0001",
+"OB0007",
+"B0013",
+"B0013.001",
+"B0013.009"
+],
+"severity": 3,
+"ttps": [
+"T1010",
+"T1057"
+]
+},
+"antiemu_windefend": {
+"categories": [
+"anti-emulation"
+],
+"file": "modules/signatures/windows/antiemu_windefend.py",
+"mbcs": [
+"OB0001",
+"B0004"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1083",
+"T1497",
+"T1518"
+]
+},
+"antiemu_wine_func": {
+"categories": [
+"anti-emulation"
+],
+"file": "modules/signatures/windows/antiemu_wine_func.py",
+"mbcs": [
+"OB0001",
+"B0004",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antiemu_wine_reg": {
+"categories": [
+"anti-emulation"
+],
+"file": "modules/signatures/windows/antiemu_wine.py",
+"mbcs": [
+"OB0001",
+"B0004",
+"B0004.003"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1518"
+]
+},
+"antisandbox_check_userdomain": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_check_userdomain.py",
+"mbcs": [
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1082",
+"T1497"
+]
+},
+"antisandbox_cuckoo": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_cuckoo.py",
+"mbcs": [
+"OB0001",
+"B0007"
+],
+"severity": 3,
+"ttps": []
+},
+"antisandbox_cuckoo_files": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_cuckoo_files.py",
+"mbcs": [
+"OB0001",
+"B0007",
+"B0007.002",
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1083",
+"T1497"
+]
+},
+"antisandbox_cuckoocrash": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_cuckoocrash.py",
+"mbcs": [
+"OB0001",
+"B0007"
+],
+"severity": 3,
+"ttps": []
+},
+"antisandbox_foregroundwindows": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_forehwnd.py",
+"mbcs": [
+"OB0001",
+"B0007"
+],
+"severity": 2,
+"ttps": []
+},
+"antisandbox_fortinet_files": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_fortinet_files.py",
+"mbcs": [
+"OB0001",
+"B0007",
+"B0007.002",
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1083",
+"T1497"
+]
+},
+"antisandbox_joe_anubis_files": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_joe_anubis_files.py",
+"mbcs": [
+"OB0001",
+"B0007",
+"B0007.002",
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1083",
+"T1497"
+]
+},
+"antisandbox_mouse_hook": {
+"categories": [
+"anti-sandbox",
+"generic"
+],
+"file": "modules/signatures/windows/antisandbox_mouse_hook.py",
+"mbcs": [
+"OB0001",
+"B0007",
+"B0007.003",
+"B0009",
+"B0009.012",
+"F0015",
+"F0015.007",
+"OB0003",
+"E1056",
+"E1056.m01"
+],
+"severity": 3,
+"ttps": [
+"T1056",
+"T1497"
+]
+},
+"antisandbox_restart": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_restart.py",
+"mbcs": [
+"OB0001",
+"B0003",
+"B0003.010",
+"OB0012"
+],
+"severity": 3,
+"ttps": [
+"T1106",
+"T1529"
+]
+},
+"antisandbox_sboxie_libs": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_sboxie_libs.py",
+"mbcs": [
+"OB0001",
+"B0007",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antisandbox_sboxie_mutex": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_sboxie_mutex.py",
+"mbcs": [
+"OB0001",
+"B0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antisandbox_sboxie_objects": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_sboxie_objects.py",
+"mbcs": [
+"OB0001",
+"B0007",
+"B0009"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antisandbox_script_timer": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_scripttimer.py",
+"mbcs": [
+"OB0001",
+"B0007"
+],
+"severity": 2,
+"ttps": [
+"T1497"
+]
+},
+"antisandbox_sleep": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_sleep.py",
+"mbcs": [
+"OB0001",
+"B0007",
+"B0007.008"
+],
+"severity": 2,
+"ttps": []
+},
+"antisandbox_sunbelt_files": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_sunbelt_files.py",
+"mbcs": [
+"OB0001",
+"B0007",
+"B0007.002",
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1083",
+"T1497"
+]
+},
+"antisandbox_sunbelt_libs": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_sunbelt_libs.py",
+"mbcs": [
+"OB0001",
+"OB0007",
+"B0007"
+],
+"severity": 3,
+"ttps": [
+"T1063"
+]
+},
+"antisandbox_suspend": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_suspend.py",
+"mbcs": [
+"OB0001",
+"B0003",
+"OB0006",
+"F0004"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1083",
+"T1106"
+]
+},
+"antisandbox_system_parameters_info": {
+"categories": [
+"anti-sandbox",
+"anti-analysis"
+],
+"file": "modules/signatures/windows/antisandbox_systemparams.py",
+"mbcs": [
+"OB0006",
+"B0011",
+"OC0008",
+"C0065"
+],
+"severity": 2,
+"ttps": [
+"T1497.001",
+"T1082"
+]
+},
+"antisandbox_threattrack_files": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_threattrack_files.py",
+"mbcs": [
+"OB0001",
+"B0007",
+"B0007.002",
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1083",
+"T1497"
+]
+},
+"antisandbox_unhook": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_unhook.py",
+"mbcs": [
+"OB0001",
+"B0003",
+"OB0006",
+"F0004",
+"F0004.003"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"antisandbox_windows_activation": {
+"categories": [
+"anti_sandbox",
+"evasion",
+"discovery"
+],
+"file": "modules/signatures/windows/antisandbox_windowsactivation.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1082",
+"T1497"
+]
+},
+"antivirus_clamav": {
+"categories": [
+"antivirus"
+],
+"file": "modules/signatures/all/antivirus_clamav.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"antivirus_virustotal": {
+"categories": [
+"antivirus"
+],
+"file": "modules/signatures/all/antivirus_virustotal.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"antivm_bochs_keys": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_bochs_keys.py",
+"mbcs": [
+"OB0001",
+"B0004",
+"B0004.003",
+"B0009",
+"B0009.005",
+"OB0007",
+"B0013"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057"
+]
+},
+"antivm_checks_available_memory": {
+"categories": [
+"antivm"
+],
+"file": "modules/signatures/windows/antivm_memory.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1082"
+]
+},
+"antivm_directory_objects": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_dirobjects.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.001",
+"OB0007",
+"E1083"
+],
+"severity": 2,
+"ttps": [
+"T1083"
+]
+},
+"antivm_display": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_display.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1082"
+]
+},
+"antivm_generic_bios": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_generic_bios.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.005",
+"B0009.024",
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1082",
+"T1497"
+]
+},
+"antivm_generic_cpu": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_generic_cpu.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.005",
+"B0009.024",
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1082",
+"T1497"
+]
+},
+"antivm_generic_disk": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_generic_disk.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.015",
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1082",
+"T1106",
+"T1497"
+]
+},
+"antivm_generic_disk_setupapi": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_generic_disk_setupapi.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1082",
+"T1497"
+]
+},
+"antivm_generic_diskreg": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_generic_diskreg.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.005",
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1082",
+"T1497"
+]
+},
+"antivm_generic_scsi": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_generic_scsi.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.005",
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1082",
+"T1497"
+]
+},
+"antivm_generic_services": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_generic_services.py",
+"mbcs": [
+"OB0007",
+"B0009.005",
+"B0009.006",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1007",
+"T1012",
+"T1497"
+]
+},
+"antivm_generic_system": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_generic_system.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.005",
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1082",
+"T1497"
+]
+},
+"antivm_hyperv_keys": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_hyperv_keys.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.005",
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1082",
+"T1497"
+]
+},
+"antivm_network_adapters": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_network_adapter.py",
+"mbcs": [
+"OB0001",
+"B0009"
+],
+"severity": 1,
+"ttps": []
+},
+"antivm_parallels_keys": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_parallels_keys.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.005",
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1082",
+"T1497"
+]
+},
+"antivm_recentdocs": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/antivm_recentdocs.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1012"
+]
+},
+"antivm_vbox_devices": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vbox_devices.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.008",
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1083",
+"T1497"
+]
+},
+"antivm_vbox_files": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vbox_files.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.008",
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1083",
+"T1497"
+]
+},
+"antivm_vbox_keys": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vbox_keys.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.005",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1497"
+]
+},
+"antivm_vbox_libs": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vbox_libs.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.001",
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1083",
+"T1497"
+]
+},
+"antivm_vbox_provname": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vbox_provname.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.001"
+],
+"severity": 3,
+"ttps": [
+"T1016",
+"T1497"
+]
+},
+"antivm_vbox_window": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vbox_window.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.009"
+],
+"severity": 3,
+"ttps": [
+"T1010",
+"T1497"
+]
+},
+"antivm_vmware_devices": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vmware_devices.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.008",
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1083",
+"T1497"
+]
+},
+"antivm_vmware_events": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vmware_events.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"OB0007",
+"E1083",
+"E1083.m01"
+],
+"severity": 3,
+"ttps": [
+"T1083",
+"T1106",
+"T1497"
+]
+},
+"antivm_vmware_files": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vmware_files.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.001",
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1083",
+"T1497"
+]
+},
+"antivm_vmware_keys": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vmware_keys.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.005",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1497"
+]
+},
+"antivm_vmware_libs": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vmware_libs.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.001",
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1083"
+]
+},
+"antivm_vmware_mutexes": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vmware_mutexes.py",
+"mbcs": [
+"OB0001",
+"B0009"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1497"
+]
+},
+"antivm_vpc_files": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vpc_files.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.001",
+"OB0007",
+"E1083"
+],
+"severity": 3,
+"ttps": [
+"T1083",
+"T1497"
+]
+},
+"antivm_vpc_keys": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vpc_keys.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.005",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1497"
+]
+},
+"antivm_vpc_mutex": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_vpc_mutex.py",
+"mbcs": [
+"OB0001",
+"B0009"
+],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1497"
+]
+},
+"antivm_wmi": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_wmi.py",
+"mbcs": [
+"B0001.002",
+"B0007",
+"OB0001"
+],
+"severity": 3,
+"ttps": [
+"T1497",
+"T1082",
+"T1047"
+]
+},
+"antivm_xen_keys": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_xen_keys.py",
+"mbcs": [
+"OB0001",
+"B0009",
+"B0009.005",
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1057",
+"T1497"
+]
+},
+"apc_injection": {
+"categories": [
+"injection",
+"evasion"
+],
+"file": "modules/signatures/windows/injection_thread.py",
+"mbcs": [
+"E1055",
+"E1055.004"
+],
+"severity": 3,
+"ttps": [
+"T1055",
+"T1055.004"
+]
+},
+"api_spamming": {
+"categories": [
+"anti-analysis"
+],
+"file": "modules/signatures/windows/api_spamming.py",
+"mbcs": [
+"OB0001",
+"B0003",
+"B0003.002",
+"B0003.003"
+],
+"severity": 3,
+"ttps": [
+"T1497"
+]
+},
+"api_uuidfromstringa": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/api_uuidfromstringa.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"apocalypse_stealer_file_behavior": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_apocalypse.py",
+"mbcs": [
+"OB0005",
+"OB0003"
+],
+"severity": 3,
+"ttps": [
+"T1503"
+]
+},
+"arkei_files": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/infostealer_arkei.py",
+"mbcs": [
+"OC0001",
+"C0016",
+"C0046"
+],
+"severity": 3,
+"ttps": []
+},
+"asyncrat_mutex": {
+"categories": [
+"infostealer",
+"keylogger",
+"rat"
+],
+"file": "modules/signatures/deprecated/asyncrat_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"azorult_mutexes": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_azorult_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"bad_certs": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/bad_certs.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1036"
+]
+},
+"bad_ssl_certs": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/bad_ssl_certs.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1587",
+"T1587.003"
+]
+},
+"banker_cridex": {
+"categories": [
+"banker",
+"trojan"
+],
+"file": "modules/signatures/deprecated/banker_cridex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"banker_prinimalka": {
+"categories": [
+"banker"
+],
+"file": "modules/signatures/deprecated/banker_prinimalka.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"banker_spyeye_mutexes": {
+"categories": [
+"banker"
+],
+"file": "modules/signatures/deprecated/banker_spyeye_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"banker_zeus_mutex": {
+"categories": [
+"banker"
+],
+"file": "modules/signatures/deprecated/banker_zeus_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"banker_zeus_p2p": {
+"categories": [
+"banker"
+],
+"file": "modules/signatures/all/banker_zeus_p2p.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"banker_zeus_url": {
+"categories": [
+"banker"
+],
+"file": "modules/signatures/all/banker_zeus_url.py",
+"mbcs": [
+"OB0004",
+"B0030"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"bcdedit_command": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/bcdedit_command.py",
+"mbcs": [
+"OB0006",
+"B0047",
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"betabot_behavior": {
+"categories": [
+"trojan"
+],
+"file": "modules/signatures/deprecated/betabot_apis.py",
+"mbcs": [
+"OC0006",
+"C0002"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"binary_yara": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/binary_yara.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"bitcoin_opencl": {
+"categories": [
+"cryptomining"
+],
+"file": "modules/signatures/windows/bitcoin_opencl.py",
+"mbcs": [
+"OB0009",
+"B0023"
+],
+"severity": 2,
+"ttps": []
+},
+"blacknet_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_blacknet.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"blackrat_apis": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_blackremote.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"blackrat_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_blackremote.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"blackrat_network_activity": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_blackremote.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"blackrat_registry_keys": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_blackremote.py",
+"mbcs": [
+"B0022",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1219"
+]
+},
+"bootkit": {
+"categories": [
+"rootkit"
+],
+"file": "modules/signatures/windows/bootkit.py",
+"mbcs": [
+"OB0006",
+"F0013"
+],
+"severity": 3,
+"ttps": [
+"T1067"
+]
+},
+"bot_athenahttp": {
+"categories": [
+"bot",
+"ddos"
+],
+"file": "modules/signatures/all/bot_athenahttp.py",
+"mbcs": [
+"OB0004",
+"B0030"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"bot_dirtjumper": {
+"categories": [
+"bot",
+"ddos"
+],
+"file": "modules/signatures/all/bot_dirtjumper.py",
+"mbcs": [
+"OB0004",
+"B0030"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"bot_drive": {
+"categories": [
+"bot",
+"ddos"
+],
+"file": "modules/signatures/all/bot_drive.py",
+"mbcs": [
+"OB0004",
+"B0030"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"bot_drive2": {
+"categories": [
+"bot",
+"ddos"
+],
+"file": "modules/signatures/all/bot_drive2.py",
+"mbcs": [
+"OB0004",
+"B0030"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"bot_kraken_mutexes": {
+"categories": [
+"bot"
+],
+"file": "modules/signatures/deprecated/kraken_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"bot_madness": {
+"categories": [
+"bot",
+"ddos"
+],
+"file": "modules/signatures/all/bot_madness.py",
+"mbcs": [
+"OB0004",
+"B0030"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"bot_russkill": {
+"categories": [
+"bot",
+"ddos"
+],
+"file": "modules/signatures/windows/bot_russkill.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"browser_addon": {
+"categories": [
+"browser"
+],
+"file": "modules/signatures/windows/browser_addon.py",
+"mbcs": [
+"OB0012",
+"E1112"
+],
+"severity": 2,
+"ttps": [
+"T1112",
+"T1176"
+]
+},
+"browser_credential_theft_headless": {
+"categories": [
+"infostealer",
+"credential_access"
+],
+"file": "modules/signatures/all/stealer_headless_browser.py",
+"mbcs": [],
+"severity": 4,
+"ttps": [
+"T1555.003",
+"T1185"
+]
+},
+"browser_helper_object": {
+"categories": [
+"browser"
+],
+"file": "modules/signatures/windows/browser_bho.py",
+"mbcs": [
+"OB0012",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1176"
+]
+},
+"browser_local_tls_interception": {
+"categories": [
+"network",
+"browser"
+],
+"file": "modules/signatures/windows/browser_local_tls_interception.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1557"
+]
+},
+"browser_needed": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/browser_needed.py",
+"mbcs": [
+"OB0007",
+"E1010"
+],
+"severity": 2,
+"ttps": [
+"T1010"
+]
+},
+"browser_scanbox": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/windows/browser_scanbox.py",
+"mbcs": [
+"OB0003",
+"OB0007",
+"E1056",
+"E1082",
+"F0002"
+],
+"severity": 3,
+"ttps": [
+"T1056",
+"T1082",
+"T1119"
+]
+},
+"browser_security": {
+"categories": [
+"browser",
+"clickfraud",
+"banker"
+],
+"file": "modules/signatures/windows/browser_security.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0004"
+],
+"severity": 3,
+"ttps": [
+"T1089",
+"T1112"
+]
+},
+"browser_startpage": {
+"categories": [
+"browser"
+],
+"file": "modules/signatures/windows/browser_startpage.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 2,
+"ttps": [
+"T1112"
+]
+},
+"byod_driver_service_install": {
+"categories": [
+"evasion",
+"persistence"
+],
+"file": "modules/signatures/all/byod.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1543.003",
+"T1068"
+]
+},
+"byod_loldrivers_match": {
+"categories": [
+"evasion",
+"privilege-escalation"
+],
+"file": "modules/signatures/all/byod.py",
+"mbcs": [
+"E1068"
+],
+"severity": 4,
+"ttps": [
+"T1068",
+"T1014",
+"T1562.001"
+]
+},
+"byod_novel_driver": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/all/byod.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1068",
+"T1014"
+]
+},
+"byod_post_load_exploitation": {
+"categories": [
+"evasion",
+"defense-evasion"
+],
+"file": "modules/signatures/all/byod.py",
+"mbcs": [],
+"severity": 5,
+"ttps": [
+"T1562",
+"T1562.001",
+"T1562.004",
+"T1068"
+]
+},
+"bypass_chromium_protection": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/bypass_chromium_protection.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"bypass_firewall": {
+"categories": [
+"bypass"
+],
+"file": "modules/signatures/windows/bypass_firewall.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"B0047",
+"F0004"
+],
+"severity": 3,
+"ttps": [
+"T1031"
+]
+},
+"cape_extracted_content": {
+"categories": [
+"banker",
+"injection"
+],
+"file": "modules/signatures/windows/cape_browser_mitb.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1185"
+]
+},
+"cape_shellcode_confirmed": {
+"categories": [
+"shellcode",
+"injection",
+"static"
+],
+"file": "modules/signatures/all/static_shellcode_check.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055",
+"T1620"
+]
+},
+"cape_shellcode_encoder": {
+"categories": [
+"shellcode",
+"obfuscation",
+"static"
+],
+"file": "modules/signatures/all/static_shellcode_check.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1027"
+]
+},
+"cape_shellcode_evasive_technique": {
+"categories": [
+"shellcode",
+"evasion",
+"static"
+],
+"file": "modules/signatures/all/static_shellcode_check.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1106"
+]
+},
+"cape_shellcode_framework": {
+"categories": [
+"shellcode",
+"injection",
+"static"
+],
+"file": "modules/signatures/all/static_shellcode_check.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1620"
+]
+},
+"cape_shellcode_likely": {
+"categories": [
+"shellcode"
+],
+"file": "modules/signatures/all/static_shellcode_check.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"cape_shellcode_network_iocs": {
+"categories": [
+"shellcode",
+"network",
+"static"
+],
+"file": "modules/signatures/all/static_shellcode_check.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"cape_shellcode_pe_loader": {
+"categories": [
+"shellcode",
+"injection"
+],
+"file": "modules/signatures/all/static_shellcode_check.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1620"
+]
+},
+"captures_screenshot": {
+"categories": [
+"infostealer",
+"rat"
+],
+"file": "modules/signatures/windows/infostealer_screenshot.py",
+"mbcs": [
+"E1113"
+],
+"severity": 3,
+"ttps": [
+"T1113"
+]
+},
+"carberp_mutex": {
+"categories": [
+"banker",
+"trojan",
+"rootkit"
+],
+"file": "modules/signatures/deprecated/carberp_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"cerber_behavior": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/cerber_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"changes_trust_center_settings": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/office_macro_settings.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"checks_uac_status": {
+"categories": [
+"uac"
+],
+"file": "modules/signatures/windows/bypass_uac.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1548"
+]
+},
+"chimera_behavior": {
+"categories": [
+"trojan"
+],
+"file": "modules/signatures/deprecated/chimera_apis.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"chromium_browser_extension_directory": {
+"categories": [
+"browser",
+"infostealer"
+],
+"file": "modules/signatures/windows/browser_addon.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1176"
+]
+},
+"clears_logs": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/clears_logs.py",
+"mbcs": [
+"OB0008",
+"E1485"
+],
+"severity": 3,
+"ttps": [
+"T1485",
+"T1070"
+]
+},
+"clickfraud_cookies": {
+"categories": [
+"clickfraud"
+],
+"file": "modules/signatures/windows/clickfraud_cookies.py",
+"mbcs": [
+"F0004"
+],
+"severity": 3,
+"ttps": []
+},
+"clickfraud_volume": {
+"categories": [
+"clickfraud"
+],
+"file": "modules/signatures/windows/clickfraud_volume.py",
+"mbcs": [
+"F0004"
+],
+"severity": 3,
+"ttps": []
+},
+"cmdline_forfiles_wildcard": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/cmdline_anomaly.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"cmdline_http_link": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/cmdline_anomaly.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 2,
+"ttps": [
+"T1059",
+"T1071"
+]
+},
+"cmdline_long_string": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/cmdline_anomaly.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"cmdline_obfuscation": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/cmdline_anomaly.py",
+"mbcs": [
+"OB0002",
+"E1027",
+"OB0006",
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1027",
+"T1059"
+]
+},
+"cmdline_process_discovery": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/process_discovery.py",
+"mbcs": [
+"OB0007"
+],
+"severity": 2,
+"ttps": [
+"T1057"
+]
+},
+"cmdline_reversed_http_link": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/cmdline_anomaly.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 4,
+"ttps": [
+"T1059",
+"T1071",
+"T1132"
+]
+},
+"cmdline_switches": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/cmdline_anomaly.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 2,
+"ttps": [
+"T1059"
+]
+},
+"cmdline_terminate": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/cmdline_anomaly.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 1,
+"ttps": [
+"T1059"
+]
+},
+"cng_large_decryption": {
+"categories": [
+"obfuscation",
+"packer",
+"evasion",
+"crypto"
+],
+"file": "modules/signatures/windows/cryptography.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1027",
+"T1140"
+]
+},
+"codelux_behavior": {
+"categories": [
+"keylogger"
+],
+"file": "modules/signatures/deprecated/codelux_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"com_spawned_process": {
+"categories": [
+"behavior",
+"evasion"
+],
+"file": "modules/signatures/all/com_process_activation.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1559.001",
+"T1218.005"
+]
+},
+"comsvcs_credentialdump": {
+"categories": [
+"credentials"
+],
+"file": "modules/signatures/windows/credentialdump_comsvcs.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1003"
+]
+},
+"contains_pe_overlay": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/static_pe_anomaly.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"copies_self": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/copies_self.py",
+"mbcs": [
+"OC0001",
+"C0016"
+],
+"severity": 3,
+"ttps": []
+},
+"crat_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_crat.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"create_suspicious_lnk_files": {
+"categories": [
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1204.001",
+"T1204.002"
+]
+},
+"creates_exe": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/creates_exe.py",
+"mbcs": [
+"OC0052"
+],
+"severity": 2,
+"ttps": []
+},
+"creates_largekey": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/creates_largekey.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"OB0012"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"creates_nullvalue": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/creates_nullvalue.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0006"
+],
+"severity": 3,
+"ttps": [
+"T1054"
+]
+},
+"creates_suspended_process": {
+"categories": [
+"injection",
+"process hollowing"
+],
+"file": "modules/signatures/windows/injection_createsuspended.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1055"
+]
+},
+"createtoolhelp32snapshot_module_enumeration": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/process_discovery.py",
+"mbcs": [
+"OB0007"
+],
+"severity": 2,
+"ttps": [
+"T1057"
+]
+},
+"credential_access_via_windows_credential_history": {
+"categories": [
+"credentials"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1555"
+]
+},
+"credential_access_windows_hello_ngc": {
+"categories": [
+"credential_access"
+],
+"file": "modules/signatures/windows/credential_access_windows_hello_ngc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1555"
+]
+},
+"credwiz_credentialaccess": {
+"categories": [
+"credentials",
+"credential_access"
+],
+"file": "modules/signatures/windows/credential_access.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1555"
+]
+},
+"critical_process": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/critical_process.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"cryptbot_files": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_cryptbot.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"cryptbot_network": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_cryptbot.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"cryptomining_stratum_command": {
+"categories": [
+"cryptomining",
+"command"
+],
+"file": "modules/signatures/windows/cryptomining.py",
+"mbcs": [
+"OB0008",
+"B0018",
+"B0018.002"
+],
+"severity": 3,
+"ttps": [
+"T1496"
+]
+},
+"cryptomix_mutexes": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_cryptomix.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"cryptopool_domains": {
+"categories": [
+"cryptomining"
+],
+"file": "modules/signatures/windows/cryptopools.py",
+"mbcs": [
+"OB0008",
+"B0018"
+],
+"severity": 1,
+"ttps": [
+"T1496"
+]
+},
+"cryptowall_behavior": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/cryptowall_apis.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"cve_2014_6332": {
+"categories": [
+"exploit_kit"
+],
+"file": "modules/signatures/windows/cve_2014_6332.py",
+"mbcs": [
+"OB0009",
+"E1203"
+],
+"severity": 3,
+"ttps": [
+"T1203"
+]
+},
+"cve_2015_2419_js": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/windows/cve_2015_2419.py",
+"mbcs": [
+"OB0008",
+"B0033",
+"E1203",
+"OB0009"
+],
+"severity": 3,
+"ttps": [
+"T1203",
+"T1499"
+]
+},
+"cve_2016-0189": {
+"categories": [
+"exploit_kit"
+],
+"file": "modules/signatures/windows/cve_2016-0189.py",
+"mbcs": [
+"OB0008",
+"B0033",
+"E1203",
+"OB0009"
+],
+"severity": 3,
+"ttps": [
+"T1203",
+"T1499"
+]
+},
+"cve_2016_7200": {
+"categories": [
+"exploit_kit"
+],
+"file": "modules/signatures/windows/cve_2016_7200.py",
+"mbcs": [
+"OB0008",
+"B0033",
+"E1203",
+"OB0009"
+],
+"severity": 3,
+"ttps": [
+"T1203",
+"T1499"
+]
+},
+"cypherit_mutexes": {
+"categories": [
+"trojan"
+],
+"file": "modules/signatures/deprecated/cypherit_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1045"
+]
+},
+"darkcomet_regkeys": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/darkcomet_regkeys.py",
+"mbcs": [
+"C0036"
+],
+"severity": 3,
+"ttps": []
+},
+"datop_loader": {
+"categories": [
+"loader"
+],
+"file": "modules/signatures/deprecated/datop_loader.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"dcrat_behavior": {
+"categories": [
+"infostealer",
+"keylogger",
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_dcrat.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"dcrat_files": {
+"categories": [
+"infostealer",
+"keylogger",
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_dcrat.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"dcrat_mutexes": {
+"categories": [
+"infostealer",
+"keylogger",
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_dcrat.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"dead_connect": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/dead_connect.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"dead_link": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/dead_link.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"debugs_self": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/debugs_self.py",
+"mbcs": [
+"OB0001",
+"B0002",
+"B0002.024"
+],
+"severity": 3,
+"ttps": []
+},
+"decompress_exe": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/windows/packer_decompress_buffer.py",
+"mbcs": [
+"B0002",
+"F0001",
+"OB0006"
+],
+"severity": 2,
+"ttps": [
+"T1027",
+"T1027.002",
+"T1620"
+]
+},
+"decoy_document": {
+"categories": [
+"exploit",
+"stealth"
+],
+"file": "modules/signatures/windows/decoy_doc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"decoy_image": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/decoy_image.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"deepfreeze_mutex": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/deepfreeze_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"deletes_consolehost_history": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/deletes_consolehost_history.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1070.003"
+]
+},
+"deletes_executed_files": {
+"categories": [
+"persistence",
+"stealth"
+],
+"file": "modules/signatures/windows/deletes_executed.py",
+"mbcs": [
+"F0007"
+],
+"severity": 3,
+"ttps": [
+"T1070"
+]
+},
+"deletes_files": {
+"categories": [
+"persistence",
+"stealth"
+],
+"file": "modules/signatures/linux/deletes_files.py",
+"mbcs": [
+"OB0006",
+"F0007"
+],
+"severity": 3,
+"ttps": [
+"T1107"
+]
+},
+"deletes_self": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/deletes_self.py",
+"mbcs": [
+"OB0006",
+"F0007"
+],
+"severity": 3,
+"ttps": [
+"T1107"
+]
+},
+"deletes_shadow_copies": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/deletes_shadowcopies.py",
+"mbcs": [
+"OB0008",
+"F0014"
+],
+"severity": 3,
+"ttps": [
+"T1490"
+]
+},
+"deletes_system_state_backup": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/deletes_system_backup.py",
+"mbcs": [
+"OB0008",
+"F0014"
+],
+"severity": 3,
+"ttps": [
+"T1490"
+]
+},
+"dep_bypass": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/windows/dep_bypass.py",
+"mbcs": [
+"OB0006",
+"B0037"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"dep_disable": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/windows/dep_disable.py",
+"mbcs": [
+"OB0006"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"detect_virtualization_via_recent_files": {
+"categories": [
+"anti-vm"
+],
+"file": "modules/signatures/windows/antivm_recent_files.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1497",
+"T1083"
+]
+},
+"dharma_mutexes": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_dharma.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"direct_hdd_access": {
+"categories": [
+"bootkit",
+"rootkit",
+"wiper"
+],
+"file": "modules/signatures/windows/bootkit.py",
+"mbcs": [
+"OB0006",
+"E1014",
+"F0013"
+],
+"severity": 3,
+"ttps": [
+"T1067"
+]
+},
+"direct_syscall_evasion": {
+"categories": [
+"evasion",
+"stealth"
+],
+"file": "modules/signatures/windows/bypass_edr_syscalls.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055",
+"T1106"
+]
+},
+"disable_driver_via_blocklist": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/abuse_hvci.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"disable_driver_via_hvcidisallowedimages": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/abuse_hvci.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"disable_hypervisor_protected_code_integrity": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/abuse_hvci.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"disables_app_launch": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/disables_app.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"B0047",
+"F0004",
+"F0004.005"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"disables_appv_virtualization": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/disables_appv_virtualization.py",
+"mbcs": [
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"disables_auto_app_termination": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/disables_app_autotermination.py",
+"mbcs": [
+"E1112"
+],
+"severity": 2,
+"ttps": [
+"T1112"
+]
+},
+"disables_backups": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/disables_backups.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1490"
+]
+},
+"disables_browser_warn": {
+"categories": [
+"generic",
+"banker",
+"clickfraud"
+],
+"file": "modules/signatures/windows/disables_browserwarn.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0004"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"disables_context_menus": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/disables_context_menus.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"disables_cpl_disable": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/disables_cpl_display.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"disables_crashdumps": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/disables_crashdumps.py",
+"mbcs": [
+"F0004"
+],
+"severity": 2,
+"ttps": [
+"T1070"
+]
+},
+"disables_event_logging": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/disables_event_logging.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0004"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"disables_folder_options": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/disables_folder_options.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"disables_mappeddrives_autodisconnect": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/disables_drives_autodisconnect.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"disables_notificationcenter": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/disables_notificationcenter.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0004"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"disables_power_options": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/disables_power_options.py",
+"mbcs": [
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"disables_restore_default_state": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/disables_restore_default_state.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1490"
+]
+},
+"disables_run_command": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/disables_run_command.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"disables_security": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/disables_security.py",
+"mbcs": [
+"F0004"
+],
+"severity": 3,
+"ttps": [
+"T1089",
+"T1112"
+]
+},
+"disables_smartscreen": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/disables_smartscreen.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0004"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"disables_spdy": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/disables_spdy.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"disables_startmenu_search": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/disables_startmenu_search.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 2,
+"ttps": [
+"T1112"
+]
+},
+"disables_system_restore": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/disables_sysrestore.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1490"
+]
+},
+"disables_uac": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/disables_uac.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1088"
+]
+},
+"disables_vba_trust_access": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/office_macro_settings.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"disables_wer": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/disables_wer.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0004",
+"F0006"
+],
+"severity": 3,
+"ttps": [
+"T1054"
+]
+},
+"disables_wfp": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/disables_wfp.py",
+"mbcs": [
+"OB0006",
+"F0004",
+"F0004.007"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"disables_windows_defender": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/disables_windefender.py",
+"mbcs": [
+"OB0006",
+"F0004"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"disables_windows_defender_dism": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/disables_windefender.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0004"
+],
+"severity": 2,
+"ttps": [
+"T1089"
+]
+},
+"disables_windows_defender_logging": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/disables_windefender.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0004"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"disables_windows_file_protection": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/disables_windows_file_protection.py",
+"mbcs": [
+"F0004"
+],
+"severity": 3,
+"ttps": []
+},
+"disables_windowsupdate": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/disables_windowsupdate.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"disables_winfirewall": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/disables_winfirewall.py",
+"mbcs": [
+"OB0006",
+"F0004",
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"discover_registry_mount_points": {
+"categories": [
+"discovery",
+"ransomware",
+"wiper"
+],
+"file": "modules/signatures/windows/discovery_mountpoints.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1082",
+"T1120"
+]
+},
+"dll_archive_execution": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/embedded_archive.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1553",
+"T1105"
+]
+},
+"dll_hijacking_via_microsoft_exchange": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1574"
+]
+},
+"dll_hijacking_via_waas_medic_svc_com_typelib": {
+"categories": [
+"evasion",
+"persistence"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1546"
+]
+},
+"dll_load_uncommon_file_types": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/dll_load_uncommon.py",
+"mbcs": [
+"F0015"
+],
+"severity": 1,
+"ttps": [
+"T1574"
+]
+},
+"dllload_suspicious_directory": {
+"categories": [
+"side loading"
+],
+"file": "modules/signatures/windows/dll_sideloading.py",
+"mbcs": [
+"F0015"
+],
+"severity": 2,
+"ttps": [
+"T1574"
+]
+},
+"document_script_exe_drop": {
+"categories": [
+"dropper",
+"downloader"
+],
+"file": "modules/signatures/windows/document_exedrop.py",
+"mbcs": [
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"domain_enumeration_commands": {
+"categories": [
+"lateral",
+"domain"
+],
+"file": "modules/signatures/windows/domain_enumeration.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1482"
+]
+},
+"dotnet_clr_usagelog_regkeys": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/modifies_dotnetclr_knobs.py",
+"mbcs": [
+"C0036"
+],
+"severity": 2,
+"ttps": []
+},
+"dotnet_code_compile": {
+"categories": [
+"evasion",
+"execution",
+"dropper",
+"dotnet",
+"exploit",
+"office"
+],
+"file": "modules/signatures/windows/compile_dotnet_code.py",
+"mbcs": [
+"OB0002",
+"E1027"
+],
+"severity": 3,
+"ttps": [
+"T1500"
+]
+},
+"dotnet_csc_build": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1500"
+]
+},
+"downloader_cabby": {
+"categories": [
+"downloader"
+],
+"file": "modules/signatures/deprecated/downloader_cabby.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"downloads_from_filehosting": {
+"categories": [
+"loader"
+],
+"file": "modules/signatures/windows/filehostings.py",
+"mbcs": [
+"OC0006",
+"C0002"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"dridex_behavior": {
+"categories": [
+"banker",
+"trojan"
+],
+"file": "modules/signatures/deprecated/dridex_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"driver_filtermanager": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/driver_filtermanager.py",
+"mbcs": [
+"E1083"
+],
+"severity": 1,
+"ttps": [
+"T1083"
+]
+},
+"driver_load": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/driver_load.py",
+"mbcs": [
+"OB0012",
+"F0010"
+],
+"severity": 2,
+"ttps": [
+"T1215"
+]
+},
+"dropper": {
+"categories": [
+"dropper"
+],
+"file": "modules/signatures/windows/dropper.py",
+"mbcs": [
+"OB0009",
+"B0023"
+],
+"severity": 2,
+"ttps": [
+"T1129"
+]
+},
+"drops_files": {
+"categories": [
+"dropper"
+],
+"file": "modules/signatures/linux/drops_files.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"dump_lsa_via_windows_error_reporting": {
+"categories": [
+"credential_access",
+"credential_dumping"
+],
+"file": "modules/signatures/windows/credential_dumping.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1003"
+]
+},
+"dynamic_function_loading": {
+"categories": [
+"anti-debug"
+],
+"file": "modules/signatures/windows/dynamic_function_loading.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"dyre_behavior": {
+"categories": [
+"banker",
+"trojan"
+],
+"file": "modules/signatures/deprecated/dyre_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"echelon_files": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_echelon.py",
+"mbcs": [
+"OB0005",
+"OB0003"
+],
+"severity": 3,
+"ttps": [
+"T1503"
+]
+},
+"enables_wdigest": {
+"categories": [
+"persistence",
+"credential_access",
+"credential_dumping"
+],
+"file": "modules/signatures/windows/credential_access.py",
+"mbcs": [
+"OB0003",
+"OB0005"
+],
+"severity": 3,
+"ttps": [
+"T1003",
+"T1112"
+]
+},
+"encrypt_data_agenttesla_http": {
+"categories": [
+"keylogger",
+"infostealer"
+],
+"file": "modules/signatures/deprecated/malware_data_encryption.py",
+"mbcs": [
+"OB0010",
+"E1560",
+"E1560.m02"
+],
+"severity": 3,
+"ttps": [
+"T1022"
+]
+},
+"encrypt_data_agentteslat2_http": {
+"categories": [
+"keylogger",
+"infostealer"
+],
+"file": "modules/signatures/deprecated/malware_data_encryption.py",
+"mbcs": [
+"OB0010",
+"E1560",
+"E1560.m02"
+],
+"severity": 3,
+"ttps": [
+"T1022"
+]
+},
+"encrypt_data_nanocore": {
+"categories": [
+"keylogger",
+"infostealer"
+],
+"file": "modules/signatures/deprecated/malware_data_encryption.py",
+"mbcs": [
+"OB0010",
+"E1560",
+"E1560.m02"
+],
+"severity": 3,
+"ttps": [
+"T1022"
+]
+},
+"encrypt_pcinfo": {
+"categories": [
+"c2",
+"encryption"
+],
+"file": "modules/signatures/deprecated/malware_data_encryption.py",
+"mbcs": [
+"OB0007"
+],
+"severity": 1,
+"ttps": [
+"T1022"
+]
+},
+"encrypted_ioc": {
+"categories": [
+"encryption"
+],
+"file": "modules/signatures/windows/encrypted_ioc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"enumerates_physical_drives": {
+"categories": [
+"bootkit",
+"rootkit",
+"wiper"
+],
+"file": "modules/signatures/windows/bootkit.py",
+"mbcs": [
+"OB0006",
+"E1014",
+"F0013"
+],
+"severity": 3,
+"ttps": [
+"T1067"
+]
+},
+"enumerates_running_processes": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/process_discovery.py",
+"mbcs": [
+"OB0007"
+],
+"severity": 2,
+"ttps": [
+"T1057"
+]
+},
+"escalate_privilege_via_named_pipe": {
+"categories": [
+"bypass"
+],
+"file": "modules/signatures/windows/ipc_namedpipe.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1134"
+]
+},
+"escalate_privilege_via_ntlm_relay": {
+"categories": [
+"bypass"
+],
+"file": "modules/signatures/windows/exploit_spooler.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1068"
+]
+},
+"etherhiding_smart_contract_call": {
+"categories": [
+"network",
+"c2",
+"defense_evasion"
+],
+"file": "modules/signatures/windows/network_c2_etherhiding.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1102",
+"T1568"
+]
+},
+"excel4_macro_urls": {
+"categories": [
+"macro",
+"office"
+],
+"file": "modules/signatures/windows/excel4_macro_urls.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1137",
+"T1137.001"
+]
+},
+"exception_driven_execution": {
+"categories": [
+"evasion",
+"anti_debugging",
+"stealth",
+"obfuscation"
+],
+"file": "modules/signatures/windows/exception_execution.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055",
+"T1622"
+]
+},
+"exe_dropper_js": {
+"categories": [
+"dropper",
+"downloader"
+],
+"file": "modules/signatures/windows/dropper_js.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"exec_crash": {
+"categories": [
+"execution"
+],
+"file": "modules/signatures/windows/exec_crash.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"execute_binary_via_appvlp": {
+"categories": [
+"bypass",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"execute_binary_via_internet_explorer_exporter": {
+"categories": [
+"bypass",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"execute_binary_via_pcalua": {
+"categories": [
+"bypass",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"execute_binary_via_run_exe_helper_utility": {
+"categories": [
+"bypass",
+"stealth",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"execute_binary_via_ttdinject": {
+"categories": [
+"bypass",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"execute_file_downloaded_via_openssh": {
+"categories": [
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1059"
+]
+},
+"execute_ps_via_syncappvpublishingserver": {
+"categories": [
+"bypass",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1059.003"
+]
+},
+"execute_remote_msi": {
+"categories": [
+"bypass",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"execute_safe_mode_from_suspicious_process": {
+"categories": [
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1059.001",
+"T1059.003"
+]
+},
+"execute_scripts_via_microsoft_management_console": {
+"categories": [
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1059",
+"T1059.005",
+"T1059.007"
+]
+},
+"execute_suspicious_powershell_via_runscripthelper": {
+"categories": [
+"bypass",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1059",
+"T1218"
+]
+},
+"execute_suspicious_powershell_via_sqlps": {
+"categories": [
+"bypass",
+"execution"
+],
+"file": "modules/signatures/windows/lolbas.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1059",
+"T1218"
+]
+},
+"execute_suspicious_processes_via_windows_mssql_service": {
+"categories": [
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1059.001",
+"T1059.003"
+]
+},
+"executes_headless_browser": {
+"categories": [
+"command",
+"evasion",
+"c2"
+],
+"file": "modules/signatures/windows/browser_suspicious.py",
+"mbcs": [
+"OB0009"
+],
+"severity": 3,
+"ttps": [
+"T1202",
+"T1564"
+]
+},
+"execution_from_self_extracting_archive": {
+"categories": [
+"bypass"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1204"
+]
+},
+"exploit_getbasekerneladdress": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/windows/exploit_getbasekerneladdress.py",
+"mbcs": [
+"OB0009",
+"E1203"
+],
+"severity": 3,
+"ttps": [
+"T1203"
+]
+},
+"exploit_gethaldispatchtable": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/windows/exploit_gethaldispatchtable.py",
+"mbcs": [
+"OB0009",
+"E1203"
+],
+"severity": 3,
+"ttps": [
+"T1203"
+]
+},
+"exploit_heapspray": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/windows/exploit_heapspray.py",
+"mbcs": [
+"OB0009",
+"E1203"
+],
+"severity": 1,
+"ttps": [
+"T1203"
+]
+},
+"explorer_http": {
+"categories": [
+"masquerading",
+"evasion",
+"execution",
+"injection"
+],
+"file": "modules/signatures/windows/network_explorer.py",
+"mbcs": [
+"E1055"
+],
+"severity": 4,
+"ttps": [
+"T1036",
+"T1055",
+"T1071"
+]
+},
+"family_proxyback": {
+"categories": [
+"malware"
+],
+"file": "modules/signatures/all/family_proxyback.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"file_credential_store_access": {
+"categories": [
+"credential_access",
+"credential_dumping"
+],
+"file": "modules/signatures/windows/credential_dumping.py",
+"mbcs": [
+"OB0005"
+],
+"severity": 3,
+"ttps": [
+"T1003"
+]
+},
+"file_credential_store_write": {
+"categories": [
+"credential_access",
+"credential_dumping"
+],
+"file": "modules/signatures/windows/credential_dumping.py",
+"mbcs": [
+"OB0005"
+],
+"severity": 3,
+"ttps": [
+"T1003"
+]
+},
+"file_ownership_takeover": {
+"categories": [
+"ransomware",
+"wiper",
+"impact",
+"infostealer"
+],
+"file": "modules/signatures/windows/file_ownership.py",
+"mbcs": [
+"OB0006",
+"E1222"
+],
+"severity": 2,
+"ttps": [
+"T1222.001"
+]
+},
+"firefox_disables_process_tab": {
+"categories": [
+"banker"
+],
+"file": "modules/signatures/windows/browser_tabs.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1185"
+]
+},
+"flare_capa_antianalysis": {
+"categories": [
+"anti-analysis"
+],
+"file": "modules/signatures/all/flarecapa_antianalysis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1497"
+]
+},
+"flare_capa_collection": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/all/flarecapa_collection.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T0882"
+]
+},
+"flare_capa_communication": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/flarecapa_communication.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1071"
+]
+},
+"flare_capa_compiler": {
+"categories": [
+"compiler"
+],
+"file": "modules/signatures/all/flarecapa_compiler.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1071"
+]
+},
+"flare_capa_datamanipulation": {
+"categories": [
+"compiler"
+],
+"file": "modules/signatures/all/flarecapa_datamanipulation.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1132"
+]
+},
+"flare_capa_executable": {
+"categories": [
+"executable"
+],
+"file": "modules/signatures/all/flarecapa_executable.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"flare_capa_hostinteraction": {
+"categories": [
+"misc"
+],
+"file": "modules/signatures/all/flarecapa_hostinteraction.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"flare_capa_impact": {
+"categories": [
+"destruction"
+],
+"file": "modules/signatures/all/flarecapa_impact.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1490",
+"T1486"
+]
+},
+"flare_capa_lib": {
+"categories": [
+"misc"
+],
+"file": "modules/signatures/all/flarecapa_lib.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"flare_capa_linking": {
+"categories": [
+"misc"
+],
+"file": "modules/signatures/all/flarecapa_linking.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1565"
+]
+},
+"flare_capa_loadcode": {
+"categories": [
+"unpacking"
+],
+"file": "modules/signatures/all/flarecapa_loadcode.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1027"
+]
+},
+"flare_capa_malwarefamily": {
+"categories": [
+"malware"
+],
+"file": "modules/signatures/all/flarecapa_malwarefamily.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"flare_capa_nursery": {
+"categories": [
+"misc"
+],
+"file": "modules/signatures/all/flarecapa_nursery.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"flare_capa_persistence": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/all/flarecapa_persistence.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1547"
+]
+},
+"flare_capa_runtime": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/all/flarecapa_runtime.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1565"
+]
+},
+"flare_capa_targeting": {
+"categories": [
+"guardrails"
+],
+"file": "modules/signatures/all/flarecapa_targeting.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1480"
+]
+},
+"fleercivet_mutex": {
+"categories": [
+"trojan"
+],
+"file": "modules/signatures/deprecated/trojan_fleercivet_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"folder_enumeration": {
+"categories": [
+"ransomware",
+"wiper",
+"infostealer",
+"discovery"
+],
+"file": "modules/signatures/windows/discovery_filesystem.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1083"
+]
+},
+"fonix_mutexes": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_fonix_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"gandcrab_mutexes": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_gandcrab.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"generates_crypto_key": {
+"categories": [],
+"file": "modules/signatures/windows/cryptography.py",
+"mbcs": [
+"OC0005",
+"C0028"
+],
+"severity": 1,
+"ttps": []
+},
+"generic_metrics": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/generic_metrics.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"generic_phish": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/generic_phish.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"geodo_banking_trojan": {
+"categories": [
+"banker",
+"trojan"
+],
+"file": "modules/signatures/deprecated/banker_geodo.py",
+"mbcs": [
+"OB0012",
+"E1112",
+"F0012"
+],
+"severity": 3,
+"ttps": [
+"T1060"
+]
+},
+"germanwiper_mutexes": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_germanwiper.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"get_clipboard_data": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/set_clipboard_data.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"gondad_js": {
+"categories": [
+"exploit_kit"
+],
+"file": "modules/signatures/deprecated/ek_gondad.py",
+"mbcs": [
+"OB0008",
+"E1059",
+"E1203",
+"OB0009",
+"E1190"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"gootkit_behavior": {
+"categories": [
+"trojan"
+],
+"file": "modules/signatures/deprecated/gootkit_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"guloader_apis": {
+"categories": [
+"downloader",
+"injection"
+],
+"file": "modules/signatures/deprecated/downloader_guloader.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"gulpix_behavior": {
+"categories": [
+"malware"
+],
+"file": "modules/signatures/deprecated/backdoor_gulpix.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"h1n1_behavior": {
+"categories": [
+"dropper"
+],
+"file": "modules/signatures/deprecated/h1n1_apis.py",
+"mbcs": [
+"OB0004",
+"B0030"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"hancitor_behavior": {
+"categories": [
+"downloader"
+],
+"file": "modules/signatures/deprecated/hancitor_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"hardware_id_profiling": {
+"categories": [
+"evasion",
+"recon",
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_volumeserial.py",
+"mbcs": [
+"E1082",
+"E1480.001"
+],
+"severity": 3,
+"ttps": [
+"T1082",
+"T1480"
+]
+},
+"hawkeye_behavior": {
+"categories": [
+"trojan",
+"keylogger"
+],
+"file": "modules/signatures/deprecated/hawkeye_apis.py",
+"mbcs": [
+"OB0003",
+"F0002"
+],
+"severity": 3,
+"ttps": [
+"T1056"
+]
+},
+"heapspray_js": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/deprecated/ek_heapsray.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"hides_recycle_bin_icon": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/hides_recyclebin_icon.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"http_request": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/http_request.py",
+"mbcs": [
+"OC0006",
+"C0002"
+],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"ie_disables_process_tab": {
+"categories": [
+"banker"
+],
+"file": "modules/signatures/windows/browser_tabs.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1185"
+]
+},
+"ie_martian_children": {
+"categories": [
+"martians"
+],
+"file": "modules/signatures/windows/martians_ie.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"image_processing_harvesting": {
+"categories": [
+"collection",
+"discovery",
+"infostealer"
+],
+"file": "modules/signatures/windows/infostealer_image_processing_harvesting.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1005",
+"T1119"
+]
+},
+"infostealer_bitcoin": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/windows/infostealer_bitcoin.py",
+"mbcs": [
+"OB0003",
+"B0028",
+"B0028.001"
+],
+"severity": 3,
+"ttps": [
+"T1005"
+]
+},
+"infostealer_browser": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/windows/infostealer_browser.py",
+"mbcs": [
+"OB0005"
+],
+"severity": 3,
+"ttps": [
+"T1081",
+"T1503"
+]
+},
+"infostealer_browser_dpapi": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/windows/infostealer_browser_dpapi.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1555",
+"T1555.003"
+]
+},
+"infostealer_browser_password": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/windows/infostealer_browser_password.py",
+"mbcs": [
+"OB0005",
+"OC0003"
+],
+"severity": 3,
+"ttps": [
+"T1081",
+"T1503"
+]
+},
+"infostealer_cookies": {
+"categories": [
+"infostealer",
+"credential_access"
+],
+"file": "modules/signatures/windows/infostealer_cookies.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1539"
+]
+},
+"infostealer_ftp": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/windows/infostealer_ftp.py",
+"mbcs": [
+"OB0003",
+"OB0005"
+],
+"severity": 3,
+"ttps": [
+"T1081"
+]
+},
+"infostealer_im": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/windows/infostealer_im.py",
+"mbcs": [
+"OB0003",
+"OB0005"
+],
+"severity": 3,
+"ttps": [
+"T1081"
+]
+},
+"infostealer_keylog": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/windows/infostealer_keylog.py",
+"mbcs": [
+"OB0003",
+"F0002",
+"F0002.001",
+"F0015",
+"F0015.007"
+],
+"severity": 3,
+"ttps": [
+"T1081"
+]
+},
+"infostealer_mail": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/windows/infostealer_mail.py",
+"mbcs": [
+"OC0003",
+"OC0005"
+],
+"severity": 3,
+"ttps": [
+"T1081"
+]
+},
+"injection_createremotethread": {
+"categories": [
+"injection"
+],
+"file": "modules/signatures/windows/injection_createremotethread.py",
+"mbcs": [
+"OB0006",
+"OB0013",
+"E1055"
+],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"injection_explorer": {
+"categories": [
+"injection"
+],
+"file": "modules/signatures/windows/injection_explorer.py",
+"mbcs": [
+"OB0006",
+"OB0013",
+"E1055"
+],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"injection_module_stomping_probing": {
+"categories": [
+"evasion",
+"injection",
+"stealth"
+],
+"file": "modules/signatures/windows/injection_modulestomping.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"injection_needextension": {
+"categories": [
+"injection"
+],
+"file": "modules/signatures/windows/injection_needextension.py",
+"mbcs": [
+"OC0001",
+"C0045"
+],
+"severity": 3,
+"ttps": []
+},
+"injection_network_traffic": {
+"categories": [
+"injection"
+],
+"file": "modules/signatures/windows/injection_network.py",
+"mbcs": [
+"B0030"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"injection_runpe": {
+"categories": [
+"injection"
+],
+"file": "modules/signatures/windows/injection_runpe.py",
+"mbcs": [
+"OB0006",
+"OB0013",
+"E1055"
+],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"injection_rwx": {
+"categories": [
+"injection"
+],
+"file": "modules/signatures/windows/injection_rwx.py",
+"mbcs": [
+"OB0006",
+"OB0013",
+"E1055"
+],
+"severity": 2,
+"ttps": [
+"T1055"
+]
+},
+"injection_themeinitapihook": {
+"categories": [
+"injection"
+],
+"file": "modules/signatures/windows/injection_themeinitapihook.py",
+"mbcs": [
+"E1055"
+],
+"severity": 1,
+"ttps": []
+},
+"injection_write_exe_process": {
+"categories": [
+"injection",
+"unpacking"
+],
+"file": "modules/signatures/windows/injection_writememory.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"injection_write_process": {
+"categories": [
+"injection",
+"unpacking"
+],
+"file": "modules/signatures/windows/injection_writememory.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1055"
+]
+},
+"install_kernel_driver_service": {
+"categories": [
+"driver",
+"rootkit",
+"bypass",
+"wiper"
+],
+"file": "modules/signatures/windows/driver_load.py",
+"mbcs": [
+"E1543.003",
+"F0011"
+],
+"severity": 3,
+"ttps": [
+"T1543.003",
+"T1068",
+"T1547.006"
+]
+},
+"internet_dropper": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/internet_dropper.py",
+"mbcs": [
+"OB0004",
+"B0030",
+"B0030.005"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"interprocess_comms_mutex": {
+"categories": [
+"lateral_movement",
+"c2",
+"ipc",
+"stealth"
+],
+"file": "modules/signatures/windows/interprocess_communication.py",
+"mbcs": [
+"E1559"
+],
+"severity": 3,
+"ttps": [
+"T1559"
+]
+},
+"interprocess_comms_named_pipe": {
+"categories": [
+"lateral_movement",
+"c2",
+"ipc",
+"stealth"
+],
+"file": "modules/signatures/windows/interprocess_communication.py",
+"mbcs": [
+"E1559"
+],
+"severity": 3,
+"ttps": [
+"T1559"
+]
+},
+"interprocess_comms_shared_memory": {
+"categories": [
+"lateral_movement",
+"c2",
+"ipc",
+"stealth"
+],
+"file": "modules/signatures/windows/interprocess_communication.py",
+"mbcs": [
+"E1559"
+],
+"severity": 3,
+"ttps": [
+"T1559"
+]
+},
+"invalid_authenticode_signature": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/static_authenticode.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1116"
+]
+},
+"ip_address_discovery_via_trusted_program": {
+"categories": [
+"discovery",
+"network"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1016"
+]
+},
+"ipc_namedpipe": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/ipc_namedpipe.py",
+"mbcs": [
+"OC0006",
+"C0003",
+"C0003.001"
+],
+"severity": 2,
+"ttps": []
+},
+"java_js": {
+"categories": [
+"exploit_kit"
+],
+"file": "modules/signatures/deprecated/ek_javaapplet.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"javascript_timer": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/script_misc.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"js_credential_access": {
+"categories": [
+"stealer"
+],
+"file": "modules/signatures/windows/js_log.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1555.003",
+"T1539",
+"T1005",
+"T1074.001"
+]
+},
+"js_discovery": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/js_log.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1082",
+"T1016",
+"T1033",
+"T1057",
+"T1049",
+"T1047",
+"T1087"
+]
+},
+"js_download_execute": {
+"categories": [
+"dropper",
+"execution"
+],
+"file": "modules/signatures/windows/js_log.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1059.007",
+"T1105"
+]
+},
+"js_eval_downloaded_code": {
+"categories": [
+"dropper",
+"execution"
+],
+"file": "modules/signatures/windows/js_log.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1059.007",
+"T1105"
+]
+},
+"js_eval_large_code": {
+"categories": [
+"obfuscation"
+],
+"file": "modules/signatures/windows/js_log.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1027",
+"T1059.007"
+]
+},
+"js_exfil_channel": {
+"categories": [
+"exfiltration"
+],
+"file": "modules/signatures/windows/js_log.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1567",
+"T1102",
+"T1572"
+]
+},
+"js_lolbin_spawn": {
+"categories": [
+"execution",
+"dropper"
+],
+"file": "modules/signatures/windows/js_log.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1218",
+"T1059.001",
+"T1059.005",
+"T1105",
+"T1140",
+"T1197"
+]
+},
+"js_persistence": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/js_log.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1547.001",
+"T1053.005",
+"T1546.003",
+"T1547.009"
+]
+},
+"js_phish": {
+"categories": [
+"phishing"
+],
+"file": "modules/signatures/windows/js_phish.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"js_raw_tcp": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/js_log.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1095",
+"T1571"
+]
+},
+"js_self_delete": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/js_log.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1070.004"
+]
+},
+"js_spawns_process": {
+"categories": [
+"execution"
+],
+"file": "modules/signatures/windows/js_log.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1059.007"
+]
+},
+"js_suspicious_redirect": {
+"categories": [
+"exploit_kit"
+],
+"file": "modules/signatures/windows/js_suspicious_redirect.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 2,
+"ttps": [
+"T1064"
+]
+},
+"karagany_files": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_karagany.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"karagany_system_event_objects": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_karagany.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"kazybot_behavior": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/kazybot_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"kelihos_behavior": {
+"categories": [
+"bot"
+],
+"file": "modules/signatures/deprecated/kelihos_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"kerberos_credential_access_via_rubeus": {
+"categories": [
+"credential_access",
+"credential_dumping"
+],
+"file": "modules/signatures/windows/credential_dumping.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1003"
+]
+},
+"kernel_crypto_driver_abuse": {
+"categories": [
+"ransomware",
+"wiper",
+"crypto"
+],
+"file": "modules/signatures/windows/ransomware_crypto.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486",
+"T1562.001"
+]
+},
+"ketrican_regkeys": {
+"categories": [
+"malware"
+],
+"file": "modules/signatures/windows/backdoor_ketrican_regkeys.py",
+"mbcs": [
+"OC0008",
+"C0036",
+"C0036.005"
+],
+"severity": 2,
+"ttps": [
+"T1012"
+]
+},
+"kibex_behavior": {
+"categories": [
+"keylogger"
+],
+"file": "modules/signatures/deprecated/kibex_apis.py",
+"mbcs": [
+"OB0003",
+"OB0005",
+"F0002"
+],
+"severity": 3,
+"ttps": [
+"T1003",
+"T1056"
+]
+},
+"koadic_apis": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/deprecated/exploitation_framework_koadic.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"koadic_network_activity": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/deprecated/exploitation_framework_koadic.py",
+"mbcs": [
+"OC0006",
+"C0002"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"kovter_behavior": {
+"categories": [
+"clickfraud",
+"downloader"
+],
+"file": "modules/signatures/deprecated/kovter_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"language_check_registry": {
+"categories": [
+"location_discovery",
+"geofence"
+],
+"file": "modules/signatures/windows/system_location_discovery.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1614",
+"T1627"
+]
+},
+"legitimate_domain_abuse": {
+"categories": [
+"network",
+"living-off-trusted-sites"
+],
+"file": "modules/signatures/windows/network_legitdomainabuse.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1102"
+]
+},
+"limerat_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_limerat.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"limerat_regkeys": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_limerat.py",
+"mbcs": [
+"B0022",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1219"
+]
+},
+"lnk_archive_execution": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/embedded_archive.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1204",
+"T1553"
+]
+},
+"load_dll_via_control_panel": {
+"categories": [
+"evasion",
+"bypass"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"loader_alien": {
+"categories": [
+"malware",
+"loader"
+],
+"file": "modules/signatures/deprecated/loader_alien.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1497.003",
+"T1564T1071.001"
+]
+},
+"locker_regedit": {
+"categories": [
+"locker"
+],
+"file": "modules/signatures/deprecated/locker_regedit.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"locker_taskmgr": {
+"categories": [
+"locker"
+],
+"file": "modules/signatures/deprecated/locker_taskmgr.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"locky_behavior": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/locky_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"lodarat_file_behavior": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_lodarat.py",
+"mbcs": [
+"OC0001"
+],
+"severity": 3,
+"ttps": []
+},
+"log4shell": {
+"categories": [
+"malware"
+],
+"file": "modules/signatures/all/log4shell.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"lokibot_mutexes": {
+"categories": [
+"trojan"
+],
+"file": "modules/signatures/deprecated/trojan_lokibot_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"long_commandline": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/cmdline_anomaly.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 2,
+"ttps": [
+"T1059"
+]
+},
+"lsa_tampering": {
+"categories": [
+"persistence",
+"execution"
+],
+"file": "modules/signatures/windows/tampers_lsa.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"lsass_credential_dumping": {
+"categories": [
+"persistence",
+"lateral",
+"credential_dumping"
+],
+"file": "modules/signatures/windows/credential_dumping.py",
+"mbcs": [
+"OB0005"
+],
+"severity": 3,
+"ttps": [
+"T1003"
+]
+},
+"malformed_dll_loading": {
+"categories": [
+"evasion",
+"stealth",
+"anti-sandbox",
+"anti-emulation"
+],
+"file": "modules/signatures/windows/dynamic_function_loading.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1027"
+]
+},
+"malicious_dynamic_function_loading": {
+"categories": [
+"malware"
+],
+"file": "modules/signatures/windows/malicious_dynamic_function_loading.py",
+"mbcs": [
+"F0015"
+],
+"severity": 1,
+"ttps": [
+"T1073"
+]
+},
+"mapped_drives_uac": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/forces_mappeddrives_uac.py",
+"mbcs": [
+"OC0008",
+"C0036"
+],
+"severity": 3,
+"ttps": []
+},
+"masquerade_process_name": {
+"categories": [
+"masquerading",
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/mimics_processname.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1036"
+]
+},
+"mass_data_encryption": {
+"categories": [
+"encryption",
+"ransomware"
+],
+"file": "modules/signatures/windows/ransomware_crypto.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"mass_file_modification_access": {
+"categories": [
+"ransomware",
+"wiper"
+],
+"file": "modules/signatures/windows/ransomware_fileaccess.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1486",
+"T1485"
+]
+},
+"mass_ransom_note_drop": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/ransomware_message.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"masslogger_artifacts": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_masslogger.py",
+"mbcs": [
+"OC0001",
+"C0052"
+],
+"severity": 3,
+"ttps": []
+},
+"masslogger_files": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_masslogger.py",
+"mbcs": [
+"OC0001",
+"C0016"
+],
+"severity": 3,
+"ttps": []
+},
+"masslogger_version": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_masslogger.py",
+"mbcs": [
+"OC0001",
+"C0052"
+],
+"severity": 3,
+"ttps": []
+},
+"mavinject_lolbin": {
+"categories": [
+"injection",
+"anti-av",
+"lolbin"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218.013"
+]
+},
+"medusalocker_mutexes": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_medusalocker.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"medusalocker_regkeys": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_medusalocker.py",
+"mbcs": [
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"mimics_agent": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/mimics_agent.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1036"
+]
+},
+"mimics_extension": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/all/mimics_filename.py",
+"mbcs": [
+"OC0001",
+"C0015"
+],
+"severity": 2,
+"ttps": [
+"T1036"
+]
+},
+"mimics_filetime": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/mimics_filetime.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1099"
+]
+},
+"mimics_icon": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/mimics_icon.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1036"
+]
+},
+"mimikatz_modules": {
+"categories": [
+"lateral",
+"credential_dumping"
+],
+"file": "modules/signatures/windows/mimikatz_modules.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"S0002"
+]
+},
+"mmc_dll_script_load": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/uses_mmc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1218"
+]
+},
+"mmc_dotnet_load": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/uses_mmc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1218"
+]
+},
+"modify_attachment_manager": {
+"categories": [
+"anti-av",
+"bypass"
+],
+"file": "modules/signatures/windows/antiav_bypass.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0004",
+"F0004.005"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"modify_certs": {
+"categories": [
+"browser"
+],
+"file": "modules/signatures/windows/modifies_certs.py",
+"mbcs": [
+"OC0008",
+"C0036",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"modify_desktop_wallpaper": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/modifies_wallpaper.py",
+"mbcs": [
+"OC0008",
+"C0035"
+],
+"severity": 3,
+"ttps": [
+"T1491"
+]
+},
+"modify_hostfile": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/modifies_hostsfile.py",
+"mbcs": [
+"OB0006",
+"OB0012",
+"B0047"
+],
+"severity": 3,
+"ttps": []
+},
+"modify_oem_information": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/modifies_oem.py",
+"mbcs": [
+"E1112"
+],
+"severity": 2,
+"ttps": [
+"T1112"
+]
+},
+"modify_proxy": {
+"categories": [
+"browser"
+],
+"file": "modules/signatures/windows/browser_proxy.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"modify_security_center_warnings": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/modifies_seccenter.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0004",
+"F0011"
+],
+"severity": 3,
+"ttps": [
+"T1031",
+"T1050",
+"T1089"
+]
+},
+"modify_uac_prompt": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/modifies_uac_notify.py",
+"mbcs": [
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1088"
+]
+},
+"modify_zoneid_ads": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/modifies_zoneid_ads.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1070",
+"T1096"
+]
+},
+"modirat_behavior": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_modi.py",
+"mbcs": [
+"C0036"
+],
+"severity": 3,
+"ttps": []
+},
+"mount_copy_to_webdav_share": {
+"categories": [
+"network",
+"discovery"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1204.002"
+]
+},
+"mountpoint_manager_access": {
+"categories": [
+"ransomware",
+"wiper",
+"discovery"
+],
+"file": "modules/signatures/windows/discovery_mountpoints.py",
+"mbcs": [
+"OB0007",
+"E1082"
+],
+"severity": 2,
+"ttps": [
+"T1082",
+"T1135"
+]
+},
+"mountpoints_volume_discovery": {
+"categories": [
+"discovery",
+"ransomware",
+"wiper"
+],
+"file": "modules/signatures/windows/discovery_mountpoints.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1082",
+"T1120"
+]
+},
+"mouse_movement_detect": {
+"categories": [
+"anti-sandbox"
+],
+"file": "modules/signatures/windows/antisandbox_mousemovement.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1497"
+]
+},
+"move_file_on_reboot": {
+"categories": [
+"malware"
+],
+"file": "modules/signatures/windows/move_file_on_reboot.py",
+"mbcs": [
+"C0063"
+],
+"severity": 1,
+"ttps": []
+},
+"ms_office_cmd_rce": {
+"categories": [
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1189"
+]
+},
+"multiple_explorer_instances": {
+"categories": [
+"command",
+"evasion"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"multiple_useragents": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/multiple_ua.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"nemty_mutexes": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_nemty.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"nemty_network_activity": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_nemty.py",
+"mbcs": [
+"OB0004",
+"B0030"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"nemty_note": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_nemty.py",
+"mbcs": [
+"OC0001",
+"C0016"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"nemty_regkeys": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_nemty.py",
+"mbcs": [
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"neshta_files": {
+"categories": [
+"virus"
+],
+"file": "modules/signatures/deprecated/virus_neshta.py",
+"mbcs": [
+"OC0001",
+"C0016"
+],
+"severity": 3,
+"ttps": []
+},
+"neshta_mutexes": {
+"categories": [
+"virus"
+],
+"file": "modules/signatures/deprecated/virus_neshta.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"neshta_regkeys": {
+"categories": [
+"virus"
+],
+"file": "modules/signatures/deprecated/virus_neshta.py",
+"mbcs": [
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"netwire_behavior": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_netwire.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"network_anomaly": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/network_anomaly.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"network_artex_useragent": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/agentic_framework_ua.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"network_bind": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/network_bind.py",
+"mbcs": [
+"OB0004",
+"B0030"
+],
+"severity": 3,
+"ttps": []
+},
+"network_cnc_http": {
+"categories": [
+"network",
+"c2"
+],
+"file": "modules/signatures/all/network_cnc_http.py",
+"mbcs": [
+"OB0004",
+"B0033"
+],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"network_cnc_https_archive": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_artex_marker": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1573"
+]
+},
+"network_cnc_https_free_webhosting": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_generic": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_interactsh": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_llm_api": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1573"
+]
+},
+"network_cnc_https_opensource": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_pastesite": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_payload": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_serviceinterface": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_socialmedia": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_telegram": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_temp_urldns": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_tempstorage": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_urlshortener": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_https_useragent": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_smtps_exfil": {
+"categories": [
+"network",
+"encryption",
+"infostealer",
+"rat",
+"keylogger"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_cnc_smtps_generic": {
+"categories": [
+"network",
+"encryption"
+],
+"file": "modules/signatures/windows/network_cnc_encrypted.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1032"
+]
+},
+"network_connection_via_suspicious_process": {
+"categories": [
+"evasion",
+"network"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1036",
+"T1055"
+]
+},
+"network_country_distribution": {
+"categories": [
+"network",
+"c2"
+],
+"file": "modules/signatures/all/network_cnc_generic.py",
+"mbcs": [
+"B0030"
+],
+"severity": 1,
+"ttps": []
+},
+"network_cyberstrikeai_useragent": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/agentic_framework_ua.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"network_dga": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/network_dga.py",
+"mbcs": [
+"B0031"
+],
+"severity": 3,
+"ttps": [
+"T1483"
+]
+},
+"network_dga_fraunhofer": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/network_dga_fraunhofer.py",
+"mbcs": [
+"B0031"
+],
+"severity": 3,
+"ttps": [
+"T1483"
+]
+},
+"network_dns_blockchain": {
+"categories": [
+"network",
+"dns"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [
+"OC0006",
+"C0011"
+],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"network_dns_doh_tls": {
+"categories": [
+"network",
+"dns"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [
+"OC0006",
+"C0011"
+],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"network_dns_idn": {
+"categories": [
+"network",
+"dns"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [
+"OC0006",
+"C0011"
+],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"network_dns_llm_api": {
+"categories": [
+"network",
+"dns"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1071"
+]
+},
+"network_dns_opennic": {
+"categories": [
+"network",
+"dns"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [
+"OC0006",
+"C0011"
+],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"network_dns_paste_site": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"network_dns_reverse_proxy": {
+"categories": [
+"network",
+"dns"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [
+"OC0006",
+"C0011"
+],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"network_dns_rmm": {
+"categories": [
+"network",
+"rmm"
+],
+"file": "modules/signatures/windows/network_rmm.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1219"
+]
+},
+"network_dns_suspicious_querytype": {
+"categories": [
+"network",
+"dns"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [
+"OC0006",
+"C0011"
+],
+"severity": 2,
+"ttps": [
+"T1094"
+]
+},
+"network_dns_temp_file_storage": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"network_dns_temp_urldns": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"network_dns_tunneling_request": {
+"categories": [
+"network",
+"dns"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [
+"OB0004",
+"B0030"
+],
+"severity": 2,
+"ttps": [
+"T1094"
+]
+},
+"network_dns_url_shortener": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"network_document_file": {
+"categories": [
+"exploit",
+"downloader"
+],
+"file": "modules/signatures/windows/network_payload_download.py",
+"mbcs": [
+"E1105"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"network_document_http": {
+"categories": [
+"virus",
+"exploit",
+"downloader"
+],
+"file": "modules/signatures/windows/network_docfile_http.py",
+"mbcs": [
+"OB0004",
+"B0030"
+],
+"severity": 3,
+"ttps": [
+"T1071",
+"T1221"
+]
+},
+"network_downloader_exe": {
+"categories": [
+"exploit",
+"downloader"
+],
+"file": "modules/signatures/windows/network_payload_download.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1129"
+]
+},
+"network_dyndns": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/network_dyndns.py",
+"mbcs": [
+"B0030"
+],
+"severity": 2,
+"ttps": [
+"T1568"
+]
+},
+"network_excessive_udp": {
+"categories": [
+"c2",
+"network"
+],
+"file": "modules/signatures/all/network_excessive_udp.py",
+"mbcs": [
+"OC0006",
+"C0001"
+],
+"severity": 2,
+"ttps": [
+"T1095"
+]
+},
+"network_fake_useragent": {
+"categories": [
+"network",
+"evasion"
+],
+"file": "modules/signatures/windows/network_fake_useragent.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1032"
+]
+},
+"network_hexstrike_useragent": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/agentic_framework_ua.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"network_http": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/network_http.py",
+"mbcs": [
+"OC0006",
+"C0002"
+],
+"severity": 2,
+"ttps": [
+"T1071",
+"T1071.001"
+]
+},
+"network_http_post": {
+"categories": [
+"network",
+"c2"
+],
+"file": "modules/signatures/all/network_cnc_http.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"network_http_rmm": {
+"categories": [
+"network",
+"rmm"
+],
+"file": "modules/signatures/windows/network_rmm.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1219"
+]
+},
+"network_icmp": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/network_icmp.py",
+"mbcs": [
+"OC0006",
+"C0014"
+],
+"severity": 3,
+"ttps": [
+"T1095"
+]
+},
+"network_ip_embedded_dns": {
+"categories": [
+"network",
+"evasion"
+],
+"file": "modules/signatures/all/network_ip_embedded_dns.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1568"
+]
+},
+"network_ip_exe": {
+"categories": [
+"network",
+"downloader"
+],
+"file": "modules/signatures/all/network_cnc_http.py",
+"mbcs": [],
+"severity": 5,
+"ttps": []
+},
+"network_irc": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/network_irc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"network_multiple_direct_ip_connections": {
+"categories": [
+"network",
+"c2"
+],
+"file": "modules/signatures/all/network_cnc_generic.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"network_open_proxy": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/network_open_proxy.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1090"
+]
+},
+"network_p2p": {
+"categories": [
+"network",
+"c2"
+],
+"file": "modules/signatures/all/network_p2p.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"network_questionable_host": {
+"categories": [
+"network",
+"c2"
+],
+"file": "modules/signatures/all/network_questionable_host.py",
+"mbcs": [
+"B0030"
+],
+"severity": 4,
+"ttps": []
+},
+"network_questionable_http_path": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/network_questionable_http_path.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"network_questionable_https_path": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/network_questionable_http_path.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"network_smtp": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/network_smtp.py",
+"mbcs": [
+"OC0006",
+"C0012"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"network_stun_turn": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/network_webrtc.py",
+"mbcs": [
+"C0001"
+],
+"severity": 2,
+"ttps": [
+"T1095"
+]
+},
+"network_tor": {
+"categories": [
+"network",
+"stealth"
+],
+"file": "modules/signatures/windows/network_tor.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1188"
+]
+},
+"network_tor_service": {
+"categories": [
+"network",
+"stealth"
+],
+"file": "modules/signatures/windows/network_tor_service.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1188"
+]
+},
+"network_torgateway": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/network_torgateway.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1188"
+]
+},
+"network_webrtc_ice_dtls": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/network_webrtc.py",
+"mbcs": [
+"C0001"
+],
+"severity": 2,
+"ttps": [
+"T1095"
+]
+},
+"network_websocket": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/network_webrtc.py",
+"mbcs": [
+"C0002"
+],
+"severity": 1,
+"ttps": [
+"T1071.001"
+]
+},
+"neutrino_js": {
+"categories": [
+"exploit_kit"
+],
+"file": "modules/signatures/deprecated/ek_neutrino.py",
+"mbcs": [
+"OB0008",
+"E1190",
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"njrat_regkeys": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_njrat_regkeys.py",
+"mbcs": [
+"B0022",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1219"
+]
+},
+"nuclear_js": {
+"categories": [
+"exploit_kit"
+],
+"file": "modules/signatures/deprecated/ek_nuclear.py",
+"mbcs": [
+"OB0008",
+"E1190",
+"OB0009",
+"E1059",
+"E1203"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"nymaim_behavior": {
+"categories": [
+"trojan",
+"ransomware"
+],
+"file": "modules/signatures/deprecated/nymaim_apis.py",
+"mbcs": [
+"OC0008",
+"C0036"
+],
+"severity": 3,
+"ttps": []
+},
+"obliquerat_files": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_oblique.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"obliquerat_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_oblique.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"obliquerat_network_activity": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_oblique.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"odbcconf_bypass": {
+"categories": [
+"bypass",
+"command"
+],
+"file": "modules/signatures/windows/bypass_applocker.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1086",
+"T1117"
+]
+},
+"office_addinloading": {
+"categories": [
+"office",
+"persistence",
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/office_dll_loading.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1137"
+]
+},
+"office_anomalous_feature": {
+"categories": [
+"office"
+],
+"file": "modules/signatures/windows/office_suspicious.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1137"
+]
+},
+"office_code_page": {
+"categories": [
+"office",
+"static"
+],
+"file": "modules/signatures/windows/office_codepage.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"office_com_load": {
+"categories": [
+"office",
+"macro"
+],
+"file": "modules/signatures/windows/office_dll_loading.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 1,
+"ttps": [
+"T1059",
+"T1137",
+"T1204"
+]
+},
+"office_cve2017_11882": {
+"categories": [
+"exploit",
+"office"
+],
+"file": "modules/signatures/windows/office_exploit.py",
+"mbcs": [
+"OB0009",
+"E1203"
+],
+"severity": 3,
+"ttps": [
+"T1203"
+]
+},
+"office_cve2017_11882_network": {
+"categories": [
+"exploit",
+"office"
+],
+"file": "modules/signatures/windows/office_exploit.py",
+"mbcs": [
+"OB0004",
+"B0030",
+"OB0009",
+"E1203"
+],
+"severity": 4,
+"ttps": [
+"T1071",
+"T1203"
+]
+},
+"office_cve_2021_40444": {
+"categories": [
+"virus"
+],
+"file": "modules/signatures/windows/office_exploit.py",
+"mbcs": [],
+"severity": 4,
+"ttps": []
+},
+"office_cve_2021_40444_m2": {
+"categories": [
+"virus"
+],
+"file": "modules/signatures/windows/office_exploit.py",
+"mbcs": [],
+"severity": 4,
+"ttps": []
+},
+"office_dde_command": {
+"categories": [
+"office"
+],
+"file": "modules/signatures/windows/office_suspicious.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1137"
+]
+},
+"office_dotnet_load": {
+"categories": [
+"office",
+"macro"
+],
+"file": "modules/signatures/windows/office_dll_loading.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1137",
+"T1204"
+]
+},
+"office_flash_load": {
+"categories": [
+"exploit",
+"office"
+],
+"file": "modules/signatures/windows/office_exploit.py",
+"mbcs": [
+"OB0009",
+"E1203"
+],
+"severity": 3,
+"ttps": [
+"T1137",
+"T1203"
+]
+},
+"office_macro": {
+"categories": [
+"office"
+],
+"file": "modules/signatures/windows/office_macro.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1137"
+]
+},
+"office_macro_autoexecution": {
+"categories": [
+"office"
+],
+"file": "modules/signatures/windows/office_macro_suspicious.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1064"
+]
+},
+"office_macro_ioc": {
+"categories": [
+"office"
+],
+"file": "modules/signatures/windows/office_macro_suspicious.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"office_macro_malicious_prediction": {
+"categories": [
+"office",
+"macro"
+],
+"file": "modules/signatures/windows/office_macro_suspicious.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"office_macro_suspicious": {
+"categories": [
+"office"
+],
+"file": "modules/signatures/windows/office_macro_suspicious.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"office_martian_children": {
+"categories": [
+"martians"
+],
+"file": "modules/signatures/windows/martians_office.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"office_mshtml_load": {
+"categories": [
+"office"
+],
+"file": "modules/signatures/windows/office_dll_loading.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1204"
+]
+},
+"office_perfkey": {
+"categories": [
+"office",
+"persistence",
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/office_dll_loading.py",
+"mbcs": [
+"OB0012",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1137"
+]
+},
+"office_postscript": {
+"categories": [
+"exploit",
+"office"
+],
+"file": "modules/signatures/windows/office_exploit.py",
+"mbcs": [
+"OB0009",
+"E1059",
+"E1203"
+],
+"severity": 3,
+"ttps": [
+"T1059",
+"T1137",
+"T1203"
+]
+},
+"office_security": {
+"categories": [
+"office"
+],
+"file": "modules/signatures/windows/office_security.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0004"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"office_suspicious_processes": {
+"categories": [
+"evasion",
+"execution",
+"dropper",
+"office"
+],
+"file": "modules/signatures/windows/office_suspicious_process.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064",
+"T1500"
+]
+},
+"office_vb_load": {
+"categories": [
+"office",
+"macro"
+],
+"file": "modules/signatures/windows/office_dll_loading.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 1,
+"ttps": [
+"T1059",
+"T1137",
+"T1204"
+]
+},
+"office_wmi_load": {
+"categories": [
+"office",
+"macro"
+],
+"file": "modules/signatures/windows/office_dll_loading.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 2,
+"ttps": [
+"T1059",
+"T1137",
+"T1204"
+]
+},
+"office_write_exe": {
+"categories": [
+"virus"
+],
+"file": "modules/signatures/windows/office_write_exe.py",
+"mbcs": [
+"OC0001",
+"C0016"
+],
+"severity": 3,
+"ttps": [
+"T1137"
+]
+},
+"okrum_mutexes": {
+"categories": [
+"malware"
+],
+"file": "modules/signatures/deprecated/backdoor_okrum_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"orcusrat_behavior": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_orcus.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"origin_langid": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/origin_langid.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"origin_resource_langid": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/origin_resource_langid.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"overlay": {
+"categories": [
+"obfuscation"
+],
+"file": "modules/signatures/all/overlay.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"overwrites_accessibility_utility": {
+"categories": [
+"evasion",
+"persistence"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1015"
+]
+},
+"overwrites_admin_password": {
+"categories": [
+"account"
+],
+"file": "modules/signatures/windows/account_modifications.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1098"
+]
+},
+"owa_web_shell_files": {
+"categories": [
+"command",
+"evasion"
+],
+"file": "modules/signatures/windows/webshell.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1505"
+]
+},
+"packer_armadillo_mutex": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/windows/packer_armadillo_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1045"
+]
+},
+"packer_armadillo_regkey": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/windows/packer_armadillo_regkey.py",
+"mbcs": [
+"OC0008",
+"C0036"
+],
+"severity": 3,
+"ttps": [
+"T1045"
+]
+},
+"packer_aspack": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_aspack.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001",
+"F0001.013"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_aspirecrypt": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_aspirecrypt.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_bedsprotector": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_bedsprotector.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_confuser": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_confuser.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001",
+"F0001.009"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_enigma": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_enigma.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_entropy": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_entropy.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_mpress": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_mpress.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_nate": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_nate.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_nspack": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_nspack.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_smartassembly": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_smartassembly.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_spices": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_spices.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_themida": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_themida.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001",
+"F0001.011"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_titan": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_titan.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_unknown_pe_section_name": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_anomaly.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_upx": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_upx.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001",
+"F0001.008"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_vmprotect": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_vmprotect.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001",
+"F0001.010"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"packer_yoda": {
+"categories": [
+"packer"
+],
+"file": "modules/signatures/all/packer_yoda.py",
+"mbcs": [
+"OB0001",
+"OB0002",
+"OB0006",
+"F0001"
+],
+"severity": 2,
+"ttps": [
+"T1045"
+]
+},
+"parallax_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_parallax_mutex.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"pdf_annot_urls_checker": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/pdf_annot_urls.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"pe_cert_invalid_signature": {
+"categories": [
+"static",
+"evasion"
+],
+"file": "modules/signatures/all/pe_cert_suspicious.py",
+"mbcs": [],
+"severity": 4,
+"ttps": [
+"T1553.002",
+"T1036"
+]
+},
+"pe_cert_self_signed": {
+"categories": [
+"static",
+"evasion"
+],
+"file": "modules/signatures/all/pe_cert_suspicious.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1553.002"
+]
+},
+"pe_cert_suspicious_issuer": {
+"categories": [
+"static",
+"evasion"
+],
+"file": "modules/signatures/all/pe_cert_suspicious.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1553.002"
+]
+},
+"pe_compile_timestomping": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/all/static_pe_anomaly.py",
+"mbcs": [
+"OB0006",
+"F0005",
+"F0005.004"
+],
+"severity": 3,
+"ttps": [
+"T1099"
+]
+},
+"pe_deep_entrypoint": {
+"categories": [
+"packer",
+"static"
+],
+"file": "modules/signatures/all/packer_anomaly.py",
+"mbcs": [
+"OB0013",
+"B0002"
+],
+"severity": 2,
+"ttps": [
+"T1027"
+]
+},
+"pe_entrypoint_in_non_code_section": {
+"categories": [
+"packer",
+"static"
+],
+"file": "modules/signatures/all/packer_anomaly.py",
+"mbcs": [
+"OB0013",
+"B0002"
+],
+"severity": 2,
+"ttps": [
+"T1027"
+]
+},
+"pe_entrypoint_outside_sections": {
+"categories": [
+"packer",
+"static"
+],
+"file": "modules/signatures/all/packer_anomaly.py",
+"mbcs": [
+"OB0013",
+"B0002"
+],
+"severity": 2,
+"ttps": [
+"T1027"
+]
+},
+"pe_exports_in_executable": {
+"categories": [
+"packer",
+"static"
+],
+"file": "modules/signatures/all/packer_anomaly.py",
+"mbcs": [
+"OB0013"
+],
+"severity": 2,
+"ttps": [
+"T1027"
+]
+},
+"pe_section_vsize_rsize_anomaly": {
+"categories": [
+"packer",
+"static"
+],
+"file": "modules/signatures/all/packer_anomaly.py",
+"mbcs": [
+"OB0013",
+"B0002"
+],
+"severity": 2,
+"ttps": [
+"T1027"
+]
+},
+"pe_tls_callbacks": {
+"categories": [
+"packer",
+"anti-debug",
+"static"
+],
+"file": "modules/signatures/all/packer_anomaly.py",
+"mbcs": [
+"OB0013",
+"B0002"
+],
+"severity": 2,
+"ttps": [
+"T1027",
+"T1055"
+]
+},
+"pe_writable_executable_section": {
+"categories": [
+"packer",
+"static"
+],
+"file": "modules/signatures/all/packer_anomaly.py",
+"mbcs": [
+"OB0013",
+"B0002"
+],
+"severity": 2,
+"ttps": [
+"T1027"
+]
+},
+"pendingfilerenameoperations_Operations": {
+"categories": [
+"evasion",
+"execution",
+"persistence"
+],
+"file": "modules/signatures/windows/abuse_hvci.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1562",
+"T1562.001"
+]
+},
+"per_file_acl_token_check": {
+"categories": [
+"wiper",
+"ransomware"
+],
+"file": "modules/signatures/windows/file_ownership.py",
+"mbcs": [
+"OB0010",
+"E1485"
+],
+"severity": 2,
+"ttps": [
+"T1485",
+"T1069"
+]
+},
+"persistence_ads": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/persistence_ads.py",
+"mbcs": [
+"OB0012"
+],
+"severity": 3,
+"ttps": [
+"T1096"
+]
+},
+"persistence_autorun": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/persistence_autorun.py",
+"mbcs": [
+"OB0012",
+"E1112",
+"F0012"
+],
+"severity": 3,
+"ttps": [
+"T1060"
+]
+},
+"persistence_autorun_tasks": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/persistence_autorun.py",
+"mbcs": [
+"OB0012",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1053",
+"T1112"
+]
+},
+"persistence_bootexecute": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/persistence_bootexecute.py",
+"mbcs": [
+"OB0012",
+"F0012"
+],
+"severity": 3,
+"ttps": [
+"T1060"
+]
+},
+"persistence_ifeo": {
+"categories": [
+"persistence",
+"injection",
+"evasion"
+],
+"file": "modules/signatures/windows/persistence_ifeo.py",
+"mbcs": [
+"OB0012",
+"E1055",
+"E1055.m02",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1183"
+]
+},
+"persistence_rdp_registry": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/persistence_remotedesktop.py",
+"mbcs": [
+"OB0012",
+"B0022",
+"E1203.m01",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1021",
+"T1112"
+]
+},
+"persistence_rdp_shadowing": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/persistence_remotedesktop.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1021"
+]
+},
+"persistence_registry_script": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/persistence_fileless.py",
+"mbcs": [
+"OB0012",
+"E1112",
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1059",
+"T1112"
+]
+},
+"persistence_safeboot": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/persistence_autorun.py",
+"mbcs": [
+"OB0012",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1060"
+]
+},
+"persistence_service": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/persistence_service.py",
+"mbcs": [
+"OB0012",
+"F0011"
+],
+"severity": 3,
+"ttps": [
+"T1050"
+]
+},
+"persistence_shim_database": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/persistence_shim.py",
+"mbcs": [
+"E1055.m03"
+],
+"severity": 3,
+"ttps": [
+"T1138"
+]
+},
+"persistence_silent_process_exit": {
+"categories": [
+"persistence",
+"injection",
+"evasion"
+],
+"file": "modules/signatures/windows/persistence_ifeo.py",
+"mbcs": [
+"OB0012",
+"E1055",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1055",
+"T1112"
+]
+},
+"persistence_via_autodial_dll_registry": {
+"categories": [
+"persistence",
+"bypass"
+],
+"file": "modules/signatures/windows/persistence_autodial_dll.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1547"
+]
+},
+"persistence_windows_recovery_resetconfig": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/persistence_windows_recovery_resetconfig.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1542"
+]
+},
+"persistence_windows_setup_autounattend": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/persistence_windows_setup_autounattend.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"persists_dev_util": {
+"categories": [
+"masquerading",
+"evasion",
+"execution",
+"dotnet"
+],
+"file": "modules/signatures/windows/whitelisting_bypass_dev_utils.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1118"
+]
+},
+"phishing_kit_detected": {
+"categories": [
+"credential_access",
+"evasion",
+"infostealer",
+"phishing",
+"static"
+],
+"file": "modules/signatures/all/credential_access_phishingkit.py",
+"mbcs": [
+"C0029.003"
+],
+"severity": 3,
+"ttps": [
+"T1111",
+"T1193",
+"T1140"
+]
+},
+"phorpiex_mutexes": {
+"categories": [
+"downloader",
+"dropper"
+],
+"file": "modules/signatures/deprecated/downloader_phorpiex_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"physical_drive_access": {
+"categories": [
+"bootkit",
+"rootkit",
+"wiper"
+],
+"file": "modules/signatures/windows/bootkit.py",
+"mbcs": [
+"OB0006",
+"E1014",
+"F0013"
+],
+"severity": 3,
+"ttps": [
+"T1067"
+]
+},
+"polymorphic": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/all/polymorphic.py",
+"mbcs": [
+"OB0006",
+"B0029"
+],
+"severity": 3,
+"ttps": []
+},
+"pony_behavior": {
+"categories": [
+"trojan",
+"infostealer"
+],
+"file": "modules/signatures/deprecated/pony_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"potential_WebShell_Via_ScreenConnectServer": {
+"categories": [
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1566",
+"T1218.001"
+]
+},
+"potential_location_discovery_via_unusual_process": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1016",
+"T1016.001"
+]
+},
+"potential_overwrite_mbr": {
+"categories": [
+"bootkit"
+],
+"file": "modules/signatures/windows/bootkit.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1067"
+]
+},
+"potential_protocol_tunneling_via_legit_utilities": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1572"
+]
+},
+"potential_protocol_tunneling_via_qemu": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1572"
+]
+},
+"poullight_files": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_poullight.py",
+"mbcs": [
+"OB0003",
+"OB0005",
+"E1113"
+],
+"severity": 3,
+"ttps": [
+"T1003",
+"T1113",
+"T1115"
+]
+},
+"powerpool_mutexes": {
+"categories": [
+"trojan"
+],
+"file": "modules/signatures/deprecated/powerpool_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"powershell_command_suspicious": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/powershell_command.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064",
+"T1086"
+]
+},
+"powershell_download": {
+"categories": [
+"downloader"
+],
+"file": "modules/signatures/windows/powershell_command.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 2,
+"ttps": [
+"T1064",
+"T1086"
+]
+},
+"powershell_history_save_mod": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/powershell_command.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1562",
+"T1562.003"
+]
+},
+"powershell_network_connection": {
+"categories": [
+"downloader"
+],
+"file": "modules/signatures/windows/powershell_command.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064",
+"T1086"
+]
+},
+"powershell_renamed": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/powershell_command.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064",
+"T1086"
+]
+},
+"powershell_renamed_commandline": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/cmdline_anomaly.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"powershell_request": {
+"categories": [
+"downloader"
+],
+"file": "modules/signatures/windows/powershell_command.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1086",
+"T1071"
+]
+},
+"powershell_reversed": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/powershell_command.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064",
+"T1086"
+]
+},
+"powershell_scriptblock_logging": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/powershell_command.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 1,
+"ttps": [
+"T1064",
+"T1086"
+]
+},
+"powershell_variable_obfuscation": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/powershell_command.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064",
+"T1086"
+]
+},
+"prevents_safeboot": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/prevents_safeboot.py",
+"mbcs": [
+"OB0006",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1490"
+]
+},
+"privilege_elevation_check": {
+"categories": [
+"discovery",
+"privilege_escalation"
+],
+"file": "modules/signatures/windows/bypass_uac_privilegecheck.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1033",
+"T1082"
+]
+},
+"process_creation_suspicious_location": {
+"categories": [
+"execution"
+],
+"file": "modules/signatures/windows/execution_suspicious.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1106"
+]
+},
+"process_interest": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/process_interest.py",
+"mbcs": [
+"OB0007"
+],
+"severity": 2,
+"ttps": [
+"T1057"
+]
+},
+"process_needed": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/process_needed.py",
+"mbcs": [
+"OB0007"
+],
+"severity": 2,
+"ttps": [
+"T1057"
+]
+},
+"procmem_yara": {
+"categories": [
+"malware"
+],
+"file": "modules/signatures/all/procmem_yara.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"protonbot_mutexes": {
+"categories": [
+"loader"
+],
+"file": "modules/signatures/deprecated/downloader_protonbot_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"punch_plus_plus_pcres": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/ppp_pcre.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"purplewave_mutexes": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_purplewave.py",
+"mbcs": [
+"OC0003",
+"C0043"
+],
+"severity": 3,
+"ttps": []
+},
+"purplewave_network_activity": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_purplewave.py",
+"mbcs": [
+"OC0006",
+"C0002"
+],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"pysa_mutexes": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_pysa_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"queries_computer_name": {
+"categories": [
+"system_discovery"
+],
+"file": "modules/signatures/windows/computer_discovery.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1614"
+]
+},
+"queries_keyboard_layout": {
+"categories": [
+"location_discovery"
+],
+"file": "modules/signatures/windows/system_location_discovery.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1614"
+]
+},
+"queries_locale_api": {
+"categories": [
+"location_discovery",
+"geofence"
+],
+"file": "modules/signatures/windows/system_location_discovery.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1614",
+"T1627"
+]
+},
+"queries_user_name": {
+"categories": [
+"system_discovery"
+],
+"file": "modules/signatures/windows/computer_discovery.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1614"
+]
+},
+"query_fips_reconnaissance": {
+"categories": [
+"discovery",
+"c2"
+],
+"file": "modules/signatures/windows/cryptography.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1082",
+"T1008"
+]
+},
+"quilclipper_behavior": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_quilclipper.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"quilclipper_mutexes": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_quilclipper.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"qulab_files": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_qulab.py",
+"mbcs": [
+"OC0001",
+"C0016"
+],
+"severity": 3,
+"ttps": []
+},
+"qulab_mutexes": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_qulab.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"raccoon_behavior": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_raccoon.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"ransomware_attribute_stripping": {
+"categories": [
+"ransomware",
+"wiper"
+],
+"file": "modules/signatures/windows/ransomware_fileaccess.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"ransomware_dmalocker": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_dmalocker.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"ransomware_extension_hijack": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/ransomware_extensionhijack.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486",
+"T1564"
+]
+},
+"ransomware_extensions_generic": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/ransomware_fileextensions.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"ransomware_extensions_known": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/ransomware_fileextensions.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"ransomware_file_modifications": {
+"categories": [
+"ransomware",
+"wiper"
+],
+"file": "modules/signatures/windows/ransomware_filemodifications.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"ransomware_files": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/ransomware_files.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"ransomware_iocp_asynchronous_encryption": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/ransomware_asynchronous_encryption.py",
+"mbcs": [],
+"severity": 4,
+"ttps": [
+"T1486"
+]
+},
+"ransomware_message": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/ransomware_message.py",
+"mbcs": [
+"OB0008",
+"E1486",
+"OC0001",
+"C0016"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"ransomware_radamant": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_radamant.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"ransomware_recyclebin": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/ransomware_recyclebin.py",
+"mbcs": [
+"OB0008",
+"E1485"
+],
+"severity": 3,
+"ttps": [
+"T1485"
+]
+},
+"ransomware_revil_regkey": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/ransomware_revil_regkey.py",
+"mbcs": [
+"E1486",
+"C0036"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"ransomware_stopdjvu": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_stopdjvu.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"rat_beebus_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_beebus_mutex.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"rat_fynloski_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_fynloski_mutex.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"rat_luminosity": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_luminosity.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"rat_nanocore": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_nanocore.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"rat_pcclient": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_pcclient.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"rat_plugx_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_plugx_mutex.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"rat_poisonivy_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_poisonivy.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"rat_quasar_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_quasar.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"rat_senna_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_senna.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"rat_spynet": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_spynet.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"rat_xtreme_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_xtreme_mutex.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"ratsnif_mutexes": {
+"categories": [
+"trojan"
+],
+"file": "modules/signatures/deprecated/rat_ratsnif_mutex.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"rdptcp_key": {
+"categories": [
+"persistence",
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/remote_desktop.py",
+"mbcs": [
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1137"
+]
+},
+"read_file_raw_disk_access": {
+"categories": [
+"bootkit",
+"wiper"
+],
+"file": "modules/signatures/windows/bootkit.py",
+"mbcs": [
+"E1006",
+"C0032",
+"F0001"
+],
+"severity": 3,
+"ttps": [
+"T1006",
+"T1561.002",
+"T1542.003"
+]
+},
+"reads_files": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/linux/reads_files.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"reads_memory_remote_process": {
+"categories": [
+"memory scraping",
+"injection"
+],
+"file": "modules/signatures/windows/memory_scraping.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"reads_password_database": {
+"categories": [
+"credential_access"
+],
+"file": "modules/signatures/windows/reads_password_database.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1555",
+"T1555.005"
+]
+},
+"reads_self": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/reads_self.py",
+"mbcs": [
+"OC0001",
+"C0051"
+],
+"severity": 2,
+"ttps": []
+},
+"recon_ai_software": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/recon_ai_software.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1518"
+]
+},
+"recon_beacon": {
+"categories": [
+"network",
+"discovery"
+],
+"file": "modules/signatures/windows/recon_beacon.py",
+"mbcs": [
+"OB0004",
+"B0030",
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1041",
+"T1082"
+]
+},
+"recon_checkip": {
+"categories": [
+"network",
+"discovery"
+],
+"file": "modules/signatures/all/recon_checkip.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"recon_fingerprint": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/recon_fingerprint.py",
+"mbcs": [
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1082"
+]
+},
+"recon_programs": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/recon_programs.py",
+"mbcs": [
+"OB0007"
+],
+"severity": 3,
+"ttps": [
+"T1012",
+"T1082",
+"T1518"
+]
+},
+"recon_systeminfo": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/recon_systeminfo.py",
+"mbcs": [
+"OB0007",
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"T1082"
+]
+},
+"registers_vectored_exception_handler": {
+"categories": [
+"evasion",
+"execution",
+"injection"
+],
+"file": "modules/signatures/windows/evasion_veh.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1055",
+"T1574"
+]
+},
+"registry_credential_dumping": {
+"categories": [
+"persistence",
+"lateral",
+"credential_dumping"
+],
+"file": "modules/signatures/windows/credential_dumping.py",
+"mbcs": [
+"OB0005"
+],
+"severity": 3,
+"ttps": [
+"T1003"
+]
+},
+"registry_credential_store_access": {
+"categories": [
+"persistence",
+"lateral",
+"credential_dumping"
+],
+"file": "modules/signatures/windows/credential_dumping.py",
+"mbcs": [
+"OB0005"
+],
+"severity": 3,
+"ttps": [
+"T1003"
+]
+},
+"registry_lsa_secrets_access": {
+"categories": [
+"credential_dumping"
+],
+"file": "modules/signatures/windows/credential_dumping.py",
+"mbcs": [
+"OB0005"
+],
+"severity": 3,
+"ttps": [
+"T1003"
+]
+},
+"regsvr32_squiblydoo_dll_load": {
+"categories": [
+"bypass"
+],
+"file": "modules/signatures/windows/bypass_applocker.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1086",
+"T1117"
+]
+},
+"remcos_files": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/remcos.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"remcos_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/remcos.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"remcos_regkeys": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/remcos.py",
+"mbcs": [
+"B0022",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1219"
+]
+},
+"remcos_shell_code_dynamic_wrapper_x": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/remcos.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1059.005",
+"T1059.007"
+]
+},
+"removes_networking_icon": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/removes_networking_icon.py",
+"mbcs": [
+"E1112"
+],
+"severity": 2,
+"ttps": [
+"T1112"
+]
+},
+"removes_pinned_programs": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/removes_pinned_programs.py",
+"mbcs": [
+"E1112"
+],
+"severity": 2,
+"ttps": [
+"T1112"
+]
+},
+"removes_security_maintenance_icon": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/removes_sec_maintain_icon.py",
+"mbcs": [
+"E1112"
+],
+"severity": 2,
+"ttps": [
+"T1112"
+]
+},
+"removes_startmenu_defaults": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/removes_startmenu_defaults.py",
+"mbcs": [
+"E1112"
+],
+"severity": 2,
+"ttps": [
+"T1112"
+]
+},
+"removes_username_startmenu": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/windows/removes_username_startmenu.py",
+"mbcs": [
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112"
+]
+},
+"removes_windows_defender_contextmenu": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/disables_windefender.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0004"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"removes_windows_defender_updates": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/disables_windefender.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1562",
+"T1562.001"
+]
+},
+"removes_zoneid_ads": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/removes_zoneid_ads.py",
+"mbcs": [
+"OC0001",
+"C0047"
+],
+"severity": 3,
+"ttps": [
+"T1096"
+]
+},
+"renamer_mutexes": {
+"categories": [
+"trojan"
+],
+"file": "modules/signatures/deprecated/virus_renamer_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"resumethread_remote_process": {
+"categories": [
+"injection",
+"unpacking"
+],
+"file": "modules/signatures/windows/injection_thread.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1055"
+]
+},
+"revil_mutexes": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_revil_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"rig_js": {
+"categories": [
+"exploit_kit"
+],
+"file": "modules/signatures/deprecated/ek_rig.py",
+"mbcs": [
+"OB0008",
+"E1190",
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"rmm_artifact_written": {
+"categories": [
+"rmm"
+],
+"file": "modules/signatures/windows/network_rmm.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1219"
+]
+},
+"rtf_anomaly_characterset": {
+"categories": [
+"office",
+"static"
+],
+"file": "modules/signatures/windows/office_rtf.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1137"
+]
+},
+"rtf_anomaly_version": {
+"categories": [
+"office",
+"static"
+],
+"file": "modules/signatures/windows/office_rtf.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1137"
+]
+},
+"rtf_aslr_bypass": {
+"categories": [
+"office",
+"static",
+"exploit"
+],
+"file": "modules/signatures/windows/office_rtf.py",
+"mbcs": [
+"OB0009",
+"E1203"
+],
+"severity": 3,
+"ttps": [
+"T1137",
+"T1203"
+]
+},
+"rtf_embedded_content": {
+"categories": [
+"office",
+"static"
+],
+"file": "modules/signatures/windows/office_rtf.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1137"
+]
+},
+"rtf_embedded_office_file": {
+"categories": [
+"office",
+"static"
+],
+"file": "modules/signatures/windows/office_rtf.py",
+"mbcs": [
+"OC0001",
+"C0016",
+"C0016.001"
+],
+"severity": 2,
+"ttps": [
+"T1137"
+]
+},
+"rtf_exploit_static": {
+"categories": [
+"exploit",
+"office",
+"static"
+],
+"file": "modules/signatures/windows/office_rtf.py",
+"mbcs": [
+"OB0009",
+"E1203"
+],
+"severity": 3,
+"ttps": [
+"T1137",
+"T1203"
+]
+},
+"satan_mutexes": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_satan_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"scrcons_wmi_script_consumer": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/wmi.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1047"
+]
+},
+"script_archive_execution": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/embedded_archive.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1553",
+"T1105"
+]
+},
+"script_created_process": {
+"categories": [
+"downloader",
+"dropper"
+],
+"file": "modules/signatures/windows/script_downloader.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"script_network_activity": {
+"categories": [
+"downloader"
+],
+"file": "modules/signatures/windows/script_downloader.py",
+"mbcs": [
+"OB0004",
+"B0030",
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"script_tool_executed": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 2,
+"ttps": [
+"T1064"
+]
+},
+"section_mapping_injection": {
+"categories": [
+"injection",
+"evasion",
+"stealth"
+],
+"file": "modules/signatures/windows/injection_sections.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"secure_login_phishing": {
+"categories": [
+"phishing"
+],
+"file": "modules/signatures/windows/secure_login_phish.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1192"
+]
+},
+"securityxploded_modules": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/windows/securityxploded_modules.py",
+"mbcs": [
+"OB0005"
+],
+"severity": 3,
+"ttps": [
+"T1003"
+]
+},
+"set_clipboard_data": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/stealing_clipboard_data.py",
+"mbcs": [
+"E1510"
+],
+"severity": 2,
+"ttps": []
+},
+"sets_autoconfig_url": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/setsautoconfigurl.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1090"
+]
+},
+"shifu_behavior": {
+"categories": [
+"banker",
+"trojan"
+],
+"file": "modules/signatures/deprecated/shifu_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"sigma_events": {
+"categories": [
+"sigma"
+],
+"file": "modules/signatures/all/sigma_events.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"silverlight_js": {
+"categories": [
+"exploit_kit"
+],
+"file": "modules/signatures/deprecated/ek_silverlight.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"similarity_match": {
+"categories": [
+"similarity",
+"malware"
+],
+"file": "modules/signatures/all/code_similarity.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"snake_ransom_mutexes": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_snake_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"sniffer_winpcap": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/sniffer_winpcap.py",
+"mbcs": [
+"OB0009",
+"B0023"
+],
+"severity": 3,
+"ttps": [
+"T1040"
+]
+},
+"sodinokibi_behavior": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_sodinokibi.py",
+"mbcs": [
+"OB0008",
+"E1486"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"spawns_dev_util": {
+"categories": [
+"masquerading",
+"evasion",
+"execution",
+"dotnet"
+],
+"file": "modules/signatures/windows/whitelisting_bypass_dev_utils.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1118"
+]
+},
+"spicyhotpot_behavior": {
+"categories": [
+"rootkit"
+],
+"file": "modules/signatures/deprecated/rootkit_spicyhotpot.py",
+"mbcs": [
+"E1014"
+],
+"severity": 3,
+"ttps": [
+"T1014"
+]
+},
+"spoofs_procname": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/spoofs_procname.py",
+"mbcs": [
+"OB0006",
+"F0005",
+"F0005.002"
+],
+"severity": 3,
+"ttps": [
+"T1036"
+]
+},
+"spooler_access": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/exploit_spooler.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"spooler_svc_start": {
+"categories": [
+"command",
+"exploitation"
+],
+"file": "modules/signatures/windows/exploit_spooler.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"spreading_autoruninf": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/spreading_autoruninf.py",
+"mbcs": [
+"OC0001",
+"C0016"
+],
+"severity": 2,
+"ttps": [
+"T1091"
+]
+},
+"squiblydoo_bypass": {
+"categories": [
+"bypass",
+"command"
+],
+"file": "modules/signatures/windows/bypass_applocker.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1086",
+"T1117"
+]
+},
+"squiblytwo_bypass": {
+"categories": [
+"bypass",
+"command"
+],
+"file": "modules/signatures/windows/bypass_applocker.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1086",
+"T1117"
+]
+},
+"stack_pivot": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/windows/stack_pivot.py",
+"mbcs": [
+"OB0009",
+"E1203"
+],
+"severity": 1,
+"ttps": [
+"T1203"
+]
+},
+"stack_pivot_file_created": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/windows/stack_pivot.py",
+"mbcs": [
+"OB0009",
+"E1203"
+],
+"severity": 3,
+"ttps": [
+"T1203"
+]
+},
+"stack_pivot_process_create": {
+"categories": [
+"exploit"
+],
+"file": "modules/signatures/windows/stack_pivot.py",
+"mbcs": [
+"OB0009",
+"E1203"
+],
+"severity": 3,
+"ttps": [
+"T1203"
+]
+},
+"static_authenticode": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/static_authenticode.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1116"
+]
+},
+"static_dotnet_anomaly": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/static_dotnet_anomaly.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"static_java": {
+"categories": [
+"static",
+"exploit"
+],
+"file": "modules/signatures/all/static_java.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"static_pdf": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/static_pdf.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1204"
+]
+},
+"static_pe_anomaly": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/static_pe_anomaly.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"static_pe_pdbpath": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/static_pe_anomaly.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"static_versioninfo_anomaly": {
+"categories": [
+"static"
+],
+"file": "modules/signatures/all/static_versioninfo_anomaly.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"stealth_childproc": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/stealth_childproc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"stealth_file": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/stealth_file.py",
+"mbcs": [
+"OB0006",
+"F0005"
+],
+"severity": 3,
+"ttps": [
+"T1158"
+]
+},
+"stealth_hidden_extension": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/stealth_hiddenextension.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"B0047",
+"F0005",
+"F0006"
+],
+"severity": 3,
+"ttps": [
+"T1054",
+"T1158"
+]
+},
+"stealth_hiddenreg": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/stealth_hiddenreg.py",
+"mbcs": [
+"OB0006",
+"F0005",
+"F0006",
+"E1112",
+"B0047"
+],
+"severity": 3,
+"ttps": [
+"T1054",
+"T1158"
+]
+},
+"stealth_hide_notifications": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/stealth_hidenotifications.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"B0047",
+"F0006"
+],
+"severity": 3,
+"ttps": [
+"T1054"
+]
+},
+"stealth_network": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/all/stealth_network.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"stealth_system_procname": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/stealth_system_procname.py",
+"mbcs": [
+"C0017"
+],
+"severity": 2,
+"ttps": [
+"T1036"
+]
+},
+"stealth_timeout": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/stealth_timelimit.py",
+"mbcs": [
+"OB0001",
+"B0003",
+"B0003.003"
+],
+"severity": 1,
+"ttps": [
+"T1497"
+]
+},
+"stealth_webhistory": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/stealth_webhistory.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1070"
+]
+},
+"stealth_window": {
+"categories": [
+"stealth"
+],
+"file": "modules/signatures/windows/stealth_window.py",
+"mbcs": [
+"E1564"
+],
+"severity": 2,
+"ttps": [
+"T1143"
+]
+},
+"stop_ransom_mutexes": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_stop.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": [
+"T1486"
+]
+},
+"stop_ransomware_cmd": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_stop.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"stop_ransomware_registry": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/ransomware_stop.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"store_executable_registry": {
+"categories": [
+"evasion",
+"persistence"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1027"
+]
+},
+"sundown_js": {
+"categories": [
+"exploit_kit"
+],
+"file": "modules/signatures/deprecated/ek_sundown.py",
+"mbcs": [
+"OB0008",
+"E1190",
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"suricata_alert": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/suricata_alert.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"suspicious_browser_arguments": {
+"categories": [
+"command",
+"evasion",
+"stealth",
+"defense_evasion"
+],
+"file": "modules/signatures/windows/browser_suspicious.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1562",
+"T1564",
+"T1218"
+]
+},
+"suspicious_certutil_use": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1130"
+]
+},
+"suspicious_command_tools": {
+"categories": [
+"command",
+"lateral"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [
+"OB0009"
+],
+"severity": 3,
+"ttps": [
+"T1202"
+]
+},
+"suspicious_communication_trusted_site": {
+"categories": [
+"living-off-trusted-sites",
+"C&C",
+"network"
+],
+"file": "modules/signatures/windows/network_livingofftrustedsites.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1071"
+]
+},
+"suspicious_execution_via_dotnet_remoting": {
+"categories": [
+"bypass",
+"execution"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1218"
+]
+},
+"suspicious_html_body": {
+"categories": [
+"phishing",
+"static"
+],
+"file": "modules/signatures/all/suspicious_html.py",
+"mbcs": [
+"C0029.003"
+],
+"severity": 1,
+"ttps": [
+"T1566.001"
+]
+},
+"suspicious_html_name": {
+"categories": [
+"phishing",
+"static"
+],
+"file": "modules/signatures/all/suspicious_html.py",
+"mbcs": [
+"C0029.003"
+],
+"severity": 1,
+"ttps": [
+"T1566.001"
+]
+},
+"suspicious_html_title": {
+"categories": [
+"phishing",
+"static"
+],
+"file": "modules/signatures/all/suspicious_html.py",
+"mbcs": [
+"C0029.003"
+],
+"severity": 1,
+"ttps": [
+"T1566.001"
+]
+},
+"suspicious_http_timeouts": {
+"categories": [
+"c2",
+"network",
+"anomaly"
+],
+"file": "modules/signatures/windows/network_c2_misc.py",
+"mbcs": [
+"C0002"
+],
+"severity": 2,
+"ttps": [
+"T1071.001"
+]
+},
+"suspicious_iocontrol_codes": {
+"categories": [
+"bootkit",
+"rootkit",
+"wiper"
+],
+"file": "modules/signatures/windows/bootkit.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1067"
+]
+},
+"suspicious_java_execution_via_win_scripts": {
+"categories": [
+"bypass"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1059"
+]
+},
+"suspicious_js_script": {
+"categories": [
+"downloader"
+],
+"file": "modules/signatures/windows/script_downloader.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"suspicious_mpcmdrun_use": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [
+"E1105"
+],
+"severity": 3,
+"ttps": [
+"T1105"
+]
+},
+"suspicious_ntdll_disk_load": {
+"categories": [
+"syscall",
+"anti-edr",
+"unhooking"
+],
+"file": "modules/signatures/windows/bypass_edr_ntdll.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1562.001",
+"T1055"
+]
+},
+"suspicious_ping_use": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [
+"OC0006",
+"C0014"
+],
+"severity": 2,
+"ttps": []
+},
+"suspicious_tld": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/network_dns_suspicious.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"sysinternals_psexec": {
+"categories": [
+"command",
+"lateral"
+],
+"file": "modules/signatures/windows/sysinternals.py",
+"mbcs": [
+"OB0009",
+"E1203",
+"E1203.m05"
+],
+"severity": 3,
+"ttps": [
+"T1203"
+]
+},
+"sysinternals_tools": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/sysinternals.py",
+"mbcs": [
+"OB0009",
+"E1203",
+"E1203.m05"
+],
+"severity": 2,
+"ttps": []
+},
+"system_account_discovery_cmd": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/collects_systeminfo_cmd.py",
+"mbcs": [
+"OB0007",
+"E1082",
+"OB0009",
+"E1059"
+],
+"severity": 2,
+"ttps": [
+"T1059",
+"T1082",
+"T1087"
+]
+},
+"system_currently_loggedin_user_cmd": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/collects_systeminfo_cmd.py",
+"mbcs": [
+"OB0007",
+"E1082",
+"OB0009",
+"E1059"
+],
+"severity": 2,
+"ttps": [
+"T1082",
+"T1059"
+]
+},
+"system_info_discovery_cmd": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/collects_systeminfo_cmd.py",
+"mbcs": [
+"OB0007",
+"E1082",
+"OB0009",
+"E1059"
+],
+"severity": 2,
+"ttps": [
+"T1082",
+"T1059"
+]
+},
+"system_info_discovery_pwsh": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/collects_systeminfo_cmd.py",
+"mbcs": [
+"OB0007",
+"E1082",
+"OB0009",
+"E1059"
+],
+"severity": 2,
+"ttps": [
+"T1059",
+"T1082"
+]
+},
+"system_network_discovery_cmd": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/collects_systeminfo_cmd.py",
+"mbcs": [
+"OB0007",
+"E1082",
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"S0103",
+"S0359"
+]
+},
+"system_network_discovery_pwsh": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/collects_systeminfo_cmd.py",
+"mbcs": [
+"OB0007",
+"E1082",
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1016",
+"T1059",
+"T1082"
+]
+},
+"system_user_discovery_cmd": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/collects_systeminfo_cmd.py",
+"mbcs": [
+"OB0007",
+"E1082",
+"OB0009",
+"E1059"
+],
+"severity": 2,
+"ttps": [
+"T1033",
+"T1059",
+"T1082"
+]
+},
+"takeownership_check": {
+"categories": [
+"wiper",
+"impact",
+"ransomware",
+"infostealer"
+],
+"file": "modules/signatures/windows/file_ownership.py",
+"mbcs": [
+"OB0010",
+"E1222"
+],
+"severity": 2,
+"ttps": [
+"T1222.001",
+"T1485"
+]
+},
+"tamper_chromium_browser_extension": {
+"categories": [
+"browser",
+"credential_access"
+],
+"file": "modules/signatures/windows/tamper_chromium_browser_extension.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1176"
+]
+},
+"tampers_etw": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/tampers_etw.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0006"
+],
+"severity": 3,
+"ttps": [
+"T1054"
+]
+},
+"tampers_powershell_logging": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/tampers_powershell_logging.py",
+"mbcs": [
+"OB0006",
+"E1112",
+"F0006"
+],
+"severity": 3,
+"ttps": [
+"T1054"
+]
+},
+"targeted_flame": {
+"categories": [
+"malware"
+],
+"file": "modules/signatures/deprecated/targeted_flame.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"terminates_remote_process": {
+"categories": [
+"persistence",
+"stealth"
+],
+"file": "modules/signatures/windows/terminates_process.py",
+"mbcs": [
+"C0018"
+],
+"severity": 2,
+"ttps": []
+},
+"territorial_disputes_sigs": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/windows/territorial_disputes_sigs.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"thread_unbacked_memory": {
+"categories": [
+"execution",
+"evasion",
+"fileless"
+],
+"file": "modules/signatures/windows/memory_unbacked_execution.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"threatfox": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/intel_threatfox.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"tinba_behavior": {
+"categories": [
+"trojan",
+"banker"
+],
+"file": "modules/signatures/deprecated/tinba_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"transient_kernel_driver": {
+"categories": [
+"wiper",
+"bootkit",
+"byovd",
+"driver",
+"rootkit"
+],
+"file": "modules/signatures/windows/wiper.py",
+"mbcs": [
+"OB0010",
+"E1485"
+],
+"severity": 3,
+"ttps": [
+"T1485",
+"T1014",
+"T1543.003",
+"T1547.006"
+]
+},
+"trickbot_mutex": {
+"categories": [
+"banker",
+"trojan"
+],
+"file": "modules/signatures/deprecated/trickbot_mutex.py",
+"mbcs": [
+"OC0003",
+"C0042"
+],
+"severity": 3,
+"ttps": []
+},
+"trickbot_task_delete": {
+"categories": [
+"banker",
+"trojan"
+],
+"file": "modules/signatures/deprecated/trickbot_files.py",
+"mbcs": [
+"OB0006",
+"F0007"
+],
+"severity": 3,
+"ttps": [
+"T1107"
+]
+},
+"trochilusrat_apis": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_trochilus.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"troldesh_behavior": {
+"categories": [
+"ransomware"
+],
+"file": "modules/signatures/deprecated/troldesh_apis.py",
+"mbcs": [
+"OC0001",
+"C00016"
+],
+"severity": 3,
+"ttps": []
+},
+"uac_bypass_cmstp": {
+"categories": [
+"bypass"
+],
+"file": "modules/signatures/windows/bypass_uac.py",
+"mbcs": [
+"OB0006"
+],
+"severity": 3,
+"ttps": [
+"T1088"
+]
+},
+"uac_bypass_cmstpcom": {
+"categories": [
+"bypass"
+],
+"file": "modules/signatures/windows/bypass_uac.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1218"
+]
+},
+"uac_bypass_delegateexecute_sdclt": {
+"categories": [
+"bypass"
+],
+"file": "modules/signatures/windows/bypass_uac.py",
+"mbcs": [
+"OB0006"
+],
+"severity": 3,
+"ttps": [
+"T1088"
+]
+},
+"uac_bypass_eventvwr": {
+"categories": [
+"bypass"
+],
+"file": "modules/signatures/windows/bypass_uac.py",
+"mbcs": [
+"OB0006"
+],
+"severity": 3,
+"ttps": [
+"T1088"
+]
+},
+"uac_bypass_fodhelper": {
+"categories": [
+"persistence"
+],
+"file": "modules/signatures/windows/bypass_uac.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1548"
+]
+},
+"uac_bypass_windows_Backup": {
+"categories": [
+"bypass"
+],
+"file": "modules/signatures/windows/bypass_uac.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1548",
+"T1548.002"
+]
+},
+"uiautomationcore_load": {
+"categories": [
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/uiautomationcore_load.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"unbacked_amsi_patching": {
+"categories": [
+"defense_evasion",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_antianalysis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1562.001"
+]
+},
+"unbacked_api_resolution": {
+"categories": [
+"evasion",
+"shellcode",
+"fileless"
+],
+"file": "modules/signatures/windows/memory_unbacked_execution.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1129",
+"T1055"
+]
+},
+"unbacked_bind_shell": {
+"categories": [
+"network",
+"c2",
+"fileless",
+"lateral_movement",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_network.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1090",
+"T1570"
+]
+},
+"unbacked_com_instantiation": {
+"categories": [
+"execution",
+"discovery",
+"lateral_movement",
+"fileless"
+],
+"file": "modules/signatures/windows/memory_unbacked_misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1047",
+"T1559"
+]
+},
+"unbacked_crypto_operations": {
+"categories": [
+"evasion",
+"c2",
+"fileless",
+"obfuscation",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1027",
+"T1573"
+]
+},
+"unbacked_debug_object_query": {
+"categories": [
+"defense_evasion",
+"anti_debugging",
+"fileless"
+],
+"file": "modules/signatures/windows/memory_unbacked_antianalysis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1622"
+]
+},
+"unbacked_delay_execution": {
+"categories": [
+"evasion",
+"c2",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1027",
+"T1497"
+]
+},
+"unbacked_dns_resolution": {
+"categories": [
+"network",
+"c2",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_network.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1071",
+"T1568"
+]
+},
+"unbacked_dotnet_execution": {
+"categories": [
+"execution",
+"fileless",
+"evasion",
+"dotnet"
+],
+"file": "modules/signatures/windows/memory_unbacked_execution.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055",
+"T1564"
+]
+},
+"unbacked_etw_patching": {
+"categories": [
+"defense_evasion",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_antianalysis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1562.006"
+]
+},
+"unbacked_exception_filter": {
+"categories": [
+"defense_evasion",
+"anti_debugging",
+"fileless"
+],
+"file": "modules/signatures/windows/memory_unbacked_antianalysis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1622",
+"T1562"
+]
+},
+"unbacked_file_dropping": {
+"categories": [
+"execution",
+"exfiltration",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1105",
+"T1074"
+]
+},
+"unbacked_hardware_breakpoint_set": {
+"categories": [
+"defense_evasion",
+"anti_debugging",
+"fileless"
+],
+"file": "modules/signatures/windows/memory_unbacked_antianalysis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1622",
+"T1562.001"
+]
+},
+"unbacked_library_load": {
+"categories": [
+"evasion",
+"execution",
+"fileless"
+],
+"file": "modules/signatures/windows/memory_unbacked_execution.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1129",
+"T1059"
+]
+},
+"unbacked_memory_apc_execution": {
+"categories": [
+"execution",
+"fileless",
+"evasion"
+],
+"file": "modules/signatures/windows/memory_unbacked_execution.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"unbacked_memory_network_connection": {
+"categories": [
+"network",
+"c2",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_network.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1071",
+"T1055"
+]
+},
+"unbacked_memory_protection_alteration": {
+"categories": [
+"evasion",
+"stealth",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_execution.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"unbacked_mutex_creation": {
+"categories": [
+"execution",
+"evasion",
+"fileless"
+],
+"file": "modules/signatures/windows/memory_unbacked_execution.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055",
+"T1480"
+]
+},
+"unbacked_named_pipe_creation": {
+"categories": [
+"command_and_control",
+"lateral_movement",
+"fileless"
+],
+"file": "modules/signatures/windows/memory_unbacked_network.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1090",
+"T1570"
+]
+},
+"unbacked_ntdll_unhooking": {
+"categories": [
+"defense_evasion",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_antianalysis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1562.001"
+]
+},
+"unbacked_privilege_escalation": {
+"categories": [
+"privilege_escalation",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_antianalysis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1134.001"
+]
+},
+"unbacked_process_creation": {
+"categories": [
+"execution",
+"evasion",
+"fileless"
+],
+"file": "modules/signatures/windows/memory_unbacked_execution.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055",
+"T1106"
+]
+},
+"unbacked_process_enumeration": {
+"categories": [
+"discovery",
+"fileless",
+"reconnaissance",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1057"
+]
+},
+"unbacked_process_mitigation_alteration": {
+"categories": [
+"defense_evasion",
+"stealth",
+"fileless"
+],
+"file": "modules/signatures/windows/memory_unbacked_antianalysis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1562"
+]
+},
+"unbacked_registry_modification": {
+"categories": [
+"persistence",
+"evasion",
+"fileless"
+],
+"file": "modules/signatures/windows/memory_unbacked_misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1547"
+]
+},
+"unbacked_scheduled_task_creation": {
+"categories": [
+"persistence",
+"lateral_movement",
+"fileless",
+"execution"
+],
+"file": "modules/signatures/windows/memory_unbacked_antianalysis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1053.005"
+]
+},
+"unbacked_service_manipulation": {
+"categories": [
+"lateral_movement",
+"persistence",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1543",
+"T1569"
+]
+},
+"unbacked_syscall_execution": {
+"categories": [
+"evasion",
+"stealth",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/bypass_edr_syscalls.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1055",
+"T1106"
+]
+},
+"unbacked_token_manipulation": {
+"categories": [
+"privilege_escalation",
+"credential_access",
+"lateral_movement"
+],
+"file": "modules/signatures/windows/memory_unbacked_misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1134"
+]
+},
+"unbacked_useragent_retrieval": {
+"categories": [
+"network",
+"c2",
+"defense_evasion",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_network.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1071"
+]
+},
+"unbacked_veh_registration": {
+"categories": [
+"evasion",
+"defense_evasion",
+"stealth"
+],
+"file": "modules/signatures/windows/memory_unbacked_execution.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1562",
+"T1055"
+]
+},
+"unbacked_wmi_execution": {
+"categories": [
+"execution",
+"lateral_movement",
+"fileless",
+"shellcode"
+],
+"file": "modules/signatures/windows/memory_unbacked_misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1047"
+]
+},
+"upatre_behavior": {
+"categories": [
+"dropper"
+],
+"file": "modules/signatures/deprecated/upatre_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"upatre_files": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/upatre_files.py",
+"mbcs": [
+"C0052"
+],
+"severity": 3,
+"ttps": []
+},
+"ursnif_behavior": {
+"categories": [
+"keylogger"
+],
+"file": "modules/signatures/deprecated/ursnif_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"user_enum": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/user_enum.py",
+"mbcs": [],
+"severity": null,
+"ttps": [
+"T1033"
+]
+},
+"uses_Microsoft_HTML_Help_Executable": {
+"categories": [
+"evasion",
+"execution"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1566",
+"T1218.001"
+]
+},
+"uses_adfind": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/uses_adfind.py",
+"mbcs": [
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"S0552"
+]
+},
+"uses_ms_protocol": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/uses_ms_protocol.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"uses_powershell_copyitem": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"uses_rdp_clip": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/remote_desktop.py",
+"mbcs": [
+"B0022",
+"E1203.m01"
+],
+"severity": 3,
+"ttps": [
+"T1021"
+]
+},
+"uses_remote_desktop_session": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/remote_desktop.py",
+"mbcs": [
+"OB0012",
+"B0022",
+"E1203.m01"
+],
+"severity": 3,
+"ttps": [
+"T1021"
+]
+},
+"uses_restart_manager_for_suspicious_activities": {
+"categories": [
+"evasion",
+"discovery"
+],
+"file": "modules/signatures/windows/misc.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1057",
+"T1486"
+]
+},
+"uses_windows_utilities": {
+"categories": [
+"command",
+"lateral"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [
+"OB0009",
+"E1203.m06"
+],
+"severity": 2,
+"ttps": [
+"T1202"
+]
+},
+"uses_windows_utilities_appcmd": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1202"
+]
+},
+"uses_windows_utilities_cipher": {
+"categories": [
+"command",
+"ransomware"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [
+"OB0008",
+"E1485"
+],
+"severity": 3,
+"ttps": [
+"T1485"
+]
+},
+"uses_windows_utilities_clickonce": {
+"categories": [
+"command",
+"evasion"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1218"
+]
+},
+"uses_windows_utilities_csvde_ldifde": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1087"
+]
+},
+"uses_windows_utilities_curl": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [
+"OB0009",
+"E1203.m06"
+],
+"severity": 1,
+"ttps": [
+"T1202"
+]
+},
+"uses_windows_utilities_dsquery": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"S0105"
+]
+},
+"uses_windows_utilities_esentutl": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"uses_windows_utilities_finger": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1202"
+]
+},
+"uses_windows_utilities_mode": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 1,
+"ttps": []
+},
+"uses_windows_utilities_nltest": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [
+"E1082"
+],
+"severity": 3,
+"ttps": [
+"S0359"
+]
+},
+"uses_windows_utilities_ntdsutil": {
+"categories": [
+"discovery"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1003"
+]
+},
+"uses_windows_utilities_setx": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"uses_windows_utilities_to_create_scheduled_task": {
+"categories": [
+"command",
+"lateral"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1053"
+]
+},
+"uses_windows_utilities_xcopy": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"vaultcmd_credentialaccess": {
+"categories": [
+"credentials",
+"credential_access"
+],
+"file": "modules/signatures/windows/credential_access.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1555"
+]
+},
+"vawtrak_behavior": {
+"categories": [
+"banker",
+"trojan"
+],
+"file": "modules/signatures/deprecated/vawtrak_apis.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"venomrat_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_venom.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"vidar_behavior": {
+"categories": [
+"infostealer"
+],
+"file": "modules/signatures/deprecated/infostealer_vidar.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"virtualcheck_js": {
+"categories": [
+"exploit_kit",
+"evasion"
+],
+"file": "modules/signatures/deprecated/ek_virtualcheck.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"virus": {
+"categories": [
+"virus"
+],
+"file": "modules/signatures/windows/virus.py",
+"mbcs": [],
+"severity": 3,
+"ttps": []
+},
+"volatility_devicetree_1": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/all/volatility_sig.py",
+"mbcs": [
+"F0010",
+"F0010.001"
+],
+"severity": 3,
+"ttps": []
+},
+"volatility_handles_1": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/all/volatility_sig.py",
+"mbcs": [
+"E1055"
+],
+"severity": 2,
+"ttps": [
+"T1055"
+]
+},
+"volatility_ldrmodules_1": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/all/volatility_sig.py",
+"mbcs": [
+"E1055"
+],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"volatility_ldrmodules_2": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/all/volatility_sig.py",
+"mbcs": [
+"E1055"
+],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"volatility_malfind_1": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/all/volatility_sig.py",
+"mbcs": [
+"E1055"
+],
+"severity": 2,
+"ttps": [
+"T1055"
+]
+},
+"volatility_malfind_2": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/all/volatility_sig.py",
+"mbcs": [
+"E1055"
+],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"volatility_modscan_1": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/all/volatility_sig.py",
+"mbcs": [
+"E1055"
+],
+"severity": 3,
+"ttps": [
+"T1055"
+]
+},
+"volatility_svcscan_1": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/all/volatility_sig.py",
+"mbcs": [
+"F0004",
+"F0011"
+],
+"severity": 3,
+"ttps": [
+"T1031",
+"T1050",
+"T1089"
+]
+},
+"volatility_svcscan_2": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/all/volatility_sig.py",
+"mbcs": [
+"F0004",
+"F0011"
+],
+"severity": 3,
+"ttps": [
+"T1031",
+"T1050",
+"T1089"
+]
+},
+"volatility_svcscan_3": {
+"categories": [
+"generic"
+],
+"file": "modules/signatures/all/volatility_sig.py",
+"mbcs": [
+"F0011"
+],
+"severity": 3,
+"ttps": [
+"T1031",
+"T1050"
+]
+},
+"warzonerat_files": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_warzone.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"warzonerat_regkeys": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_warzone.py",
+"mbcs": [
+"B0022",
+"E1112"
+],
+"severity": 3,
+"ttps": [
+"T1112",
+"T1219"
+]
+},
+"web_shell_files": {
+"categories": [
+"command",
+"evasion"
+],
+"file": "modules/signatures/windows/webshell.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1505"
+]
+},
+"web_shell_processes": {
+"categories": [
+"command",
+"evasion"
+],
+"file": "modules/signatures/windows/webshell.py",
+"mbcs": [],
+"severity": 2,
+"ttps": [
+"T1505"
+]
+},
+"webmail_phish": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/windows/webmail_phish.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1503"
+]
+},
+"webshell_file_write": {
+"categories": [
+"webshell"
+],
+"file": "modules/signatures/windows/webshell_file_write.py",
+"mbcs": [],
+"severity": 1,
+"ttps": [
+"T1505"
+]
+},
+"whois_create": {
+"categories": [
+"network"
+],
+"file": "modules/signatures/all/whois_create.py",
+"mbcs": [
+"B0031"
+],
+"severity": 2,
+"ttps": []
+},
+"win32_process_create": {
+"categories": [
+"martians"
+],
+"file": "modules/signatures/windows/wmi.py",
+"mbcs": [],
+"severity": 4,
+"ttps": [
+"T1047"
+]
+},
+"windows_defender_powershell": {
+"categories": [
+"anti-av"
+],
+"file": "modules/signatures/windows/disables_windefender.py",
+"mbcs": [
+"OB0006",
+"F0004",
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1089"
+]
+},
+"wiper_activity_log": {
+"categories": [
+"wiper",
+"impact"
+],
+"file": "modules/signatures/windows/wiper.py",
+"mbcs": [
+"OB0010",
+"E1485"
+],
+"severity": 3,
+"ttps": [
+"T1485"
+]
+},
+"wiper_commandline_disk_destruction": {
+"categories": [
+"wiper",
+"impact"
+],
+"file": "modules/signatures/windows/wiper.py",
+"mbcs": [
+"OB0010",
+"E1485"
+],
+"severity": 3,
+"ttps": [
+"T1485",
+"T1561.001"
+]
+},
+"wiper_disk_fill_attack": {
+"categories": [
+"wiper",
+"impact"
+],
+"file": "modules/signatures/windows/wiper.py",
+"mbcs": [
+"OB0010",
+"E1485"
+],
+"severity": 3,
+"ttps": [
+"T1485",
+"T1561"
+]
+},
+"wiper_epmntdrv_rawdisk": {
+"categories": [
+"wiper",
+"bootkit"
+],
+"file": "modules/signatures/windows/wiper.py",
+"mbcs": [
+"OB0010",
+"E1485",
+"F0013"
+],
+"severity": 3,
+"ttps": [
+"T1485",
+"T1561.002",
+"T1542.003"
+]
+},
+"wiper_file_eof_truncation": {
+"categories": [
+"wiper",
+"impact"
+],
+"file": "modules/signatures/windows/wiper.py",
+"mbcs": [
+"OB0010",
+"E1485",
+"C0052"
+],
+"severity": 3,
+"ttps": [
+"T1485",
+"T1561"
+]
+},
+"wiper_recycle_bin_destruction": {
+"categories": [
+"wiper",
+"impact"
+],
+"file": "modules/signatures/windows/wiper.py",
+"mbcs": [
+"OB0010",
+"E1485"
+],
+"severity": 3,
+"ttps": [
+"T1485",
+"T1070"
+]
+},
+"wiper_rmdir_drive": {
+"categories": [
+"wiper",
+"impact"
+],
+"file": "modules/signatures/windows/wiper.py",
+"mbcs": [
+"OB0010",
+"E1485"
+],
+"severity": 3,
+"ttps": [
+"T1485",
+"T1561"
+]
+},
+"wiper_zeroedbytes": {
+"categories": [
+"wiper",
+"ransomware"
+],
+"file": "modules/signatures/windows/wiper.py",
+"mbcs": [
+"C0052",
+"F0014"
+],
+"severity": 3,
+"ttps": [
+"T1485",
+"T1561",
+"T1561.001"
+]
+},
+"wiper_zeroedbytes_large_file": {
+"categories": [
+"wiper"
+],
+"file": "modules/signatures/windows/wiper.py",
+"mbcs": [
+"C0052",
+"F0014"
+],
+"severity": 3,
+"ttps": [
+"T1485",
+"T1495",
+"T1561.001"
+]
+},
+"wm_copydata_ipc": {
+"categories": [
+"evasion",
+"lateral_movement",
+"botnet",
+"ipc"
+],
+"file": "modules/signatures/windows/interprocess_communication.py",
+"mbcs": [
+"E1559"
+],
+"severity": 3,
+"ttps": [
+"T1559"
+]
+},
+"wmi_create_process": {
+"categories": [
+"martians"
+],
+"file": "modules/signatures/windows/wmi.py",
+"mbcs": [
+"OC0003",
+"C0017",
+"C0017.002"
+],
+"severity": 3,
+"ttps": [
+"T1047"
+]
+},
+"wmi_script_process": {
+"categories": [
+"martians"
+],
+"file": "modules/signatures/windows/wmi.py",
+"mbcs": [
+"OB0009",
+"E1059"
+],
+"severity": 3,
+"ttps": [
+"T1064"
+]
+},
+"wmic_command_suspicious": {
+"categories": [
+"command"
+],
+"file": "modules/signatures/windows/windows_utilities.py",
+"mbcs": [],
+"severity": 3,
+"ttps": [
+"T1047"
+]
+},
+"writes_files": {
+"categories": [
+"evasion"
+],
+"file": "modules/signatures/linux/writes_files.py",
+"mbcs": [],
+"severity": 2,
+"ttps": []
+},
+"writes_sysvol": {
+"categories": [
+"credential_access"
+],
+"file": "modules/signatures/windows/accesses_sysvol.py",
+"mbcs": [
+"OC0001",
+"C0052"
+],
+"severity": 3,
+"ttps": [
+"T1552"
+]
+},
+"xpertrat_files": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_xpert.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+},
+"xpertrat_mutexes": {
+"categories": [
+"rat"
+],
+"file": "modules/signatures/deprecated/rat_xpert.py",
+"mbcs": [
+"B0022"
+],
+"severity": 3,
+"ttps": [
+"T1219"
+]
+}
+}

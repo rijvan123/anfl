@@ -1,0 +1,7 @@
+row,method,ref,data_protocol,metric,reported_value,label
+B1,Nebula,[4],Speakeasy + two other sandbox datasets,TPR at low FPR,peak 12% improvement over prior models at low FPR (average outperformance),reported
+B2,MeMalDet,[6],"MemMal-D2024, temporal split, unseen obfuscated malware",Accuracy; F1,up to 98.82%; 98.72%,reported
+B3,MsDroid,[33],">81K Android apps; zero-day, evolution, obfuscation",F1 vs 5 baselines,5.37% to 49.52% F1 advantage,reported
+B4,DEEPCAPA,[30],"API sequences from memory snapshots, 29 ATT&CK techniques",Precision; recall,95.80%; 93.76%,reported
+B5,Malware2ATT&CK,[26],"two test sets, malware-to-technique mapping",Average F1,83.6%,reported
+B6,IG drift explanation,[19],"EMBER features, Windows PE families",Share flagged as drift,"approx. 30% of post-training samples; IG > SHAP, LIME",reported

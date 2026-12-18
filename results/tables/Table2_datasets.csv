@@ -1,0 +1,6 @@
+id,dataset,licence,views,used_in_S5,splits,role
+D1,EMBER2024 (thrember v3 features),see S4 provenance log,V1 static structure; V2 byte/string statistics; V3 capa capabilities,"68,041 files (keyed-hash 20% of the S4 Win32/Win64 sample plus all challenge files)","train 47,894 / test 12,109 / challenge 4,039 / val 3,999","detection, family attribution, variant generalisation, adaptation stream"
+D2,WinMET v3 (CAPEv2 reports),GPL-3.0-or-later,"V4 dynamic (API windows, events, signatures) as evidence graphs","31,844 reports","train 19,106 / test 6,369 / val 6,369","attribution, correlation, variant linking, localisation (never detection)"
+D3,Quo Vadis (EMBER v2 features + Speakeasy traces),see S4 provenance log,V1/V2 static; V4 emulated API calls,"27,297 files (keyed-hash 30% of files with both views)","train 22,244 / test 5,053","detection, type attribution, cross-source"
+D4,Avast-CTU,MIT,–,not used (host click-through; WinMET time split used instead),–,–
+D5,MemMal-D2024,Apache-2.0,V5 memory (Volatility features),"57,634 rows after de-duplication; malware rows only for attribution",per-family chronological 60/20/20; global year split <=2018 vs 2019-2021,"memory-view attribution benchmark (never detection, never joined by sample)"

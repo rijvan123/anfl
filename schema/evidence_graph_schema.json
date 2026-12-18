@@ -1,0 +1,125 @@
+{
+  "schema": "ANFL behavioural evidence graph",
+  "version": "1.0 (S2, 14 Dec 2026)",
+  "max_nodes": 512,
+  "attack_version": "Enterprise v20.1",
+  "node_types": {
+    "capability": {
+      "features": [
+        "capa_rule_hash64",
+        "namespace_onehot",
+        "match_count"
+      ],
+      "view": "V3"
+    },
+    "process": {
+      "features": [
+        "image_name_bucket",
+        "tree_depth",
+        "call_count",
+        "error_exit"
+      ],
+      "view": "V4"
+    },
+    "api_window": {
+      "features": [
+        "api_category_hist32",
+        "seq16_token_ids"
+      ],
+      "view": "V4",
+      "window_calls": 64
+    },
+    "network_event": {
+      "features": [
+        "protocol",
+        "port_bucket",
+        "dns_http_flag",
+        "count"
+      ],
+      "view": "V4"
+    },
+    "file_registry_event": {
+      "features": [
+        "operation",
+        "path_category",
+        "count"
+      ],
+      "view": "V4"
+    },
+    "signature": {
+      "features": [
+        "name_hash64",
+        "severity",
+        "confidence"
+      ],
+      "view": "V4 (CAPE only)"
+    },
+    "attack_technique": {
+      "features": [
+        "technique_onehot_706"
+      ],
+      "view": "mapped"
+    }
+  },
+  "edge_types": [
+    [
+      "process",
+      "executes",
+      "api_window"
+    ],
+    [
+      "api_window",
+      "produces",
+      "network_event"
+    ],
+    [
+      "api_window",
+      "produces",
+      "file_registry_event"
+    ],
+    [
+      "signature",
+      "marks",
+      "process"
+    ],
+    [
+      "signature",
+      "marks",
+      "api_window"
+    ],
+    [
+      "capability",
+      "maps_to",
+      "attack_technique"
+    ],
+    [
+      "signature",
+      "maps_to",
+      "attack_technique"
+    ],
+    [
+      "process",
+      "spawns",
+      "process"
+    ],
+    [
+      "capability",
+      "candidate_cross_view",
+      "api_window"
+    ]
+  ],
+  "ground_truth_links_never_input": {
+    "G-a": "capability and signature mapped to the same technique in the same sample",
+    "G-b": "signature marks naming processes/calls",
+    "G-c": "family and variant-cluster membership across samples"
+  },
+  "pruning": {
+    "processes": "rank by call count",
+    "api_windows": "rank by API-category rarity (training IDF)",
+    "events": "aggregate per (type, category)"
+  },
+  "storage": {
+    "edges": "int32 typed edge lists",
+    "node_features": "float32"
+  }
+}
